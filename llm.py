@@ -8,7 +8,6 @@ load_dotenv()  # before importing langfuse so the keys are picked up
 
 from langfuse import get_client
 from langfuse.openai import OpenAI  # traced by Langfuse
-from openai import OpenAI as PlainOpenAI  # not traced
 
 OLLAMA_URL = os.getenv("OLLAMA_URL", "http://localhost:11434/v1")
 EMBED_MODEL = os.getenv("EMBED_MODEL", "nomic-embed-text")
@@ -60,7 +59,6 @@ def run_llm(
 
 
 def embed(texts):
-    """Return one embedding vector per text (not traced in Langfuse)."""
-    client = PlainOpenAI(base_url=OLLAMA_URL, api_key="ollama")
-    res = client.embeddings.create(model=EMBED_MODEL, input=texts)
+    """Return one embedding vector per text."""
+    res = _get_client(OLLAMA_URL, "ollama").embeddings.create(model=EMBED_MODEL, input=texts)
     return [d.embedding for d in res.data]
