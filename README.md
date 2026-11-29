@@ -53,11 +53,11 @@ Each stage reads its Ollama model from `.env`: `WORLD_MODEL`, `CHARACTERS_MODEL`
 Every stage runs in one of two modes:
 
 - **Live**: the stage calls the LLM and generates its artifact. This is the stage you are testing.
-- **Baseline**: the stage does **not** call the LLM. It loads a fixed, pre-written artifact from the `baseline/` folder instead, so the stages you are *not* testing give the same input every time. That makes your results comparable with everyone else's, and runs faster.
+- **Baseline**: the stage does **not** call the LLM. It loads a fixed, pre-written artifact from a baseline set in `baseline/` instead, so the stages you are *not* testing give the same input every time. That makes your results comparable with everyone else's, and runs faster.
 
-`--live` chooses which stages are live (`world`, `characters`, `conflict`, `dialog`, a comma-separated list, or `all`, the default). All the others use their baseline. For example, `--live dialog` loads the world, characters and conflict from `baseline/` and makes a single LLM call for the dialog.
+`--live` chooses which stages are live (`world`, `characters`, `conflict`, `dialog`, a comma-separated list, or `all`, the default). All the others use their baseline. For example, `--live dialog` loads the world, characters and conflict from the baseline set and makes a single LLM call for the dialog.
 
-The fixed artifacts are in [`baseline/`](baseline/), one file per stage: `world.json`, `characters.json`, `conflict.json` and `dialog.json`. They match the schemas in `schemas/`. They are shared by the whole group, so don't change them for a single experiment; agree on it first. To make a better baseline, copy a good file from `output/<run-id>/`.
+The fixed artifacts are in [`baseline/`](baseline/), one folder per baseline set (`baseline/default/` is used unless you pass `--baseline <name>`), each with one file per stage: `world.json`, `characters.json`, `conflict.json` and `dialog.json`. To add a set, create `baseline/<name>/` with those four files and run `python pipeline.py --live dialog --baseline <name>`. They match the schemas in `schemas/`. They are shared by the whole group, so don't change them for a single experiment; agree on it first. To make a better baseline, copy the good files from `output/<run-id>/` into a new folder.
 
 The `idea` argument is only used by the `world` stage, so it has an effect only when `world` is live.
 
@@ -70,7 +70,7 @@ The `idea` argument is only used by the `world` stage, so it has an effect only 
 | `stages/` | One class per stage, on top of the `Stage` base class in `stages/stage.py` |
 | `schemas/` | JSON schema for each stage's output; it constrains the model's answer |
 | `scoring/` | Objective rubric metrics (O1–O7) and the script that pushes them to Langfuse (see [Scoring](#scoring)) |
-| `baseline/` | Fixed artifacts used by the stages that aren't live (see above) |
+| `baseline/<name>/` | Fixed artifacts used by the stages that aren't live (see above) |
 | `output/<run-id>/` | Artifacts of each run, one folder per run (git-ignored). It has all four files: generated ones for live stages and copies of the baseline for the rest, plus `run.json` with the run's live stages |
 
 ## Working on a stage

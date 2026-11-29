@@ -1,0 +1,30 @@
+{
+  "conflict": "After fleeing into the deep desert, Paul and Jessica are brought before Stilgar's Fremen, who demand that Paul prove his worth in a ritual duel to the death. Paul sees in his visions that he must fight and win, Jessica begs him to avoid bloodshed to stay hidden, and Stilgar insists the law of the desert cannot be bent for outsiders.",
+  "conflict_genre": [
+    "drama",
+    "action"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Paul Atreides",
+        "Lady Jessica"
+      ],
+      "description": "Mother and son; Jessica tries to protect Paul from violence while Paul trusts his visions and his own judgment over her caution."
+    },
+    {
+      "characters": [
+        "Paul Atreides",
+        "Stilgar"
+      ],
+      "description": "Cautious strangers; Stilgar tests Paul without mercy while Paul slowly earns his respect."
+    },
+    {
+      "characters": [
+        "Lady Jessica",
+        "Stilgar"
+      ],
+      "description": "Wary allies; Jessica tries to negotiate for her son's life while Stilgar refuses to bend the customs of his people."
+    }
+  ]
+}

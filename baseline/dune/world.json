@@ -1,0 +1,22 @@
+{
+  "narrative": "Arrakis is a harsh desert planet and the only source of the spice melange, the most valuable substance in the universe. The Fremen, a people hardened by the desert, live in hidden underground sietches, save every drop of water and ride the giant sandworms. Outsiders are rarely trusted, and survival depends on following the customs of the desert.",
+  "genre": "science_fiction",
+  "tone": "dark",
+  "rules": [
+    "Water is the most precious resource on Arrakis; wasting it is a grave offense among the Fremen.",
+    "Giant sandworms are sacred and are drawn to rhythmic vibrations on the sand, making open desert travel deadly.",
+    "Fremen law decides leadership and disputes through ritual duels, and strangers must prove their worth before being accepted."
+  ],
+  "species": ["human", "sandworm"],
+  "classes": ["noble", "Bene Gesserit", "Fremen"],
+  "places": [
+    {
+      "name": "Deep desert",
+      "desc": "An endless stretch of dunes hunted by sandworms, with almost no water and no shelter."
+    },
+    {
+      "name": "Sietch Tabr",
+      "desc": "A hidden underground Fremen community carved into the rocks, led by Stilgar."
+    }
+  ]
+}

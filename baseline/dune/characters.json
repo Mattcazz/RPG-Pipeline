@@ -1,0 +1,46 @@
+{
+  "characters": [
+    {
+      "name": "Paul Atreides",
+      "desc": "A young duke's heir who fled into the desert of Arrakis after his family was betrayed, and who is haunted by visions of the future.",
+      "gender": "male",
+      "age": 15,
+      "personality": "A disciplined, thoughtful and proud young noble who trusts his visions over advice, even when they point toward violence he doesn't want.",
+      "voice": {
+        "tone": "calm and grave",
+        "speech_style": "Measured and formal, with cryptic remarks when he speaks about what he has seen coming."
+      },
+      "specie": "human",
+      "class": "noble",
+      "traits": ["prescient", "disciplined", "proud", "conflicted"]
+    },
+    {
+      "name": "Lady Jessica",
+      "desc": "Paul's mother and a Bene Gesserit who trained him, trying to keep them both alive among a people who don't trust outsiders.",
+      "gender": "female",
+      "age": 33,
+      "personality": "A composed, protective and calculating woman who weighs every word and fears losing her son to the destiny others expect of him.",
+      "voice": {
+        "tone": "controlled and firm",
+        "speech_style": "Precise and elegant, using careful persuasion to steer others without raising her voice."
+      },
+      "specie": "human",
+      "class": "Bene Gesserit",
+      "traits": ["protective", "calculating", "composed", "persuasive"]
+    },
+    {
+      "name": "Stilgar",
+      "desc": "The leader of a Fremen sietch who must decide whether the two outsiders are a gift or a threat to his people.",
+      "gender": "male",
+      "age": 45,
+      "personality": "A pragmatic, devout and watchful desert leader who respects the customs of his people and measures strangers by what they do, not what they say.",
+      "voice": {
+        "tone": "deep and solemn",
+        "speech_style": "Blunt and ritualistic, speaking in Fremen sayings and short, final statements."
+      },
+      "specie": "human",
+      "class": "Fremen",
+      "traits": ["pragmatic", "devout", "watchful", "authoritative"]
+    }
+  ]
+}

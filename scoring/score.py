@@ -35,11 +35,18 @@ STAGES = {
 STAGES = {k: (c.filename, c.name) for k, c in STAGES.items()}
 
 
+def baseline_of(run_dir):
+    """Baseline set a run used (from run.json); older runs used 'default'."""
+    meta = run_dir / "run.json"
+    return json.loads(meta.read_text(encoding="utf-8")).get("baseline", "default") if meta.is_file() else "default"
+
+
 def load(run_dir):
-    """All four artifacts: from the run folder when the stage was live, else from baseline/."""
+    """All four artifacts: from the run folder when the stage was live, else from baseline/<name>/."""
     out = {}
+    baseline = ROOT / "baseline" / baseline_of(run_dir)
     for s, (f, _) in STAGES.items():
-        path = run_dir / f if (run_dir / f).is_file() else ROOT / "baseline" / f
+        path = run_dir / f if (run_dir / f).is_file() else baseline / f
         out[s] = json.loads(path.read_text(encoding="utf-8"))
     return out
 
@@ -140,12 +147,12 @@ def main():
             groups = {}
             for r in runs:
                 if (r, stage) in per_run and per_run[(r, stage)]["schema_valid"]:
-                    groups.setdefault(idea_of(ROOT / "output" / r), []).append(r)
-            for idea, rs in groups.items():
+                    groups.setdefault((idea_of(ROOT / "output" / r), baseline_of(ROOT / "output" / r)), []).append(r)
+            for (idea, baseline), rs in groups.items():
                 if len(rs) < 2:
                     continue
                 sim = checks.novelty([json.dumps(runs[r][stage], ensure_ascii=False) for r in rs], embed)
-                print(f"O7 {stage} (idea {idea!r}): {len(rs)} runs, similarity {sim:.4g}")
+                print(f"O7 {stage} (idea {idea!r}, baseline {baseline!r}): {len(rs)} runs, similarity {sim:.4g}")
                 for r in rs:
                     per_run[(r, stage)]["O7_cross_run_similarity"] = sim
 
