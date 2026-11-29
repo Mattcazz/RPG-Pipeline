@@ -24,6 +24,12 @@ idea ─▶ world ─▶ characters ─▶ conflict ─▶ dialog
    - Ollama in Docker runs on the CPU, so `qwen3:4b` is slower than on a GPU.
    - If you already run Ollama on your machine, start only MongoDB with `docker compose up -d mongo`. Or keep both and set `OLLAMA_PORT` (and `OLLAMA_URL`) in `.env` to avoid the port clash.
    - The MongoDB collections (`inputs`, `dialogs`) are created by the Python code, not by Docker: `db/mongo.py` has `ensure_schema()`, which runs on the first connection and is safe to repeat. Changing the schema there needs no data wipe.
+4. **Seed the dialog examples** (once, after the containers are up; safe to repeat):
+   ```bash
+   python -m retrievers.dialog.seed
+   ```
+   This loads the curated examples in `retrievers/dialog/seed/` into MongoDB. The dialog stage retrieves the most similar ones and adds them to its prompt, so it has no examples until you run this.
+   - Use `python -m ...` from the project root, not `python retrievers/dialog/seed.py`. Run as a plain script, Python can't find the other project files (`llm.py`, `db/`) and fails with `ModuleNotFoundError`.
 
 ## Running
 
