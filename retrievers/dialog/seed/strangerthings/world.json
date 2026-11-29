@@ -1,0 +1,30 @@
+{
+  "narrative": "In a quiet 1980s American town, a secret government lab opens a gateway to a dark parallel dimension filled with monsters. Children, parents and police must work together to survive things that adults refuse to believe and to protect a girl with strange powers.",
+  "genre": "science_fiction",
+  "tone": "dark",
+  "rules": [
+    "A hidden dimension called the Upside Down exists beside the real world and is full of monsters.",
+    "Eleven has telekinetic powers, but using them for too long exhausts her.",
+    "The government hides the truth, so the town's residents must figure it out on their own."
+  ],
+  "species": [
+    "human",
+    "monster"
+  ],
+  "classes": [
+    "child",
+    "police officer",
+    "scientist",
+    "psychic"
+  ],
+  "places": [
+    {
+      "name": "Wheeler basement",
+      "desc": "A cozy basement where the kids play, plan and hide their secrets."
+    },
+    {
+      "name": "Hawkins Lab",
+      "desc": "A mysterious government lab on the edge of town where the experiments began."
+    }
+  ]
+}

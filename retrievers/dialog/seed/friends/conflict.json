@@ -1,0 +1,30 @@
+{
+  "conflict": "At the coffee house, Ross finally decides to confess his feelings to Rachel, but Rachel mentions she has a date that night. Chandler tries to push Ross to speak up with a stream of jokes, Ross keeps stalling, and Rachel pretends not to notice anything.",
+  "conflict_genre": [
+    "comedy",
+    "drama"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Ross Geller",
+        "Rachel Green"
+      ],
+      "description": "Old friends with a long-standing mutual attraction; Ross hides his feelings and Rachel acts oblivious."
+    },
+    {
+      "characters": [
+        "Ross Geller",
+        "Chandler Bing"
+      ],
+      "description": "Best friends; Chandler teases Ross but is the only one who truly pushes him to be brave."
+    },
+    {
+      "characters": [
+        "Rachel Green",
+        "Chandler Bing"
+      ],
+      "description": "Friendly roommates-of-the-group; Chandler jokes with her and quietly covers for Ross."
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "narrative": "Across a vast African savanna, a circle of life links every animal to the land. A lion king rules in balance with all creatures, but when a jealous relative seizes the throne, the kingdom withers and the rightful heir must find the courage to return.",
+  "genre": "fantasy",
+  "tone": "sad",
+  "rules": [
+    "Every animal is part of a great circle of life, and the king is responsible for keeping it in balance.",
+    "The throne passes to the king's heir, and a usurper's rule brings drought and hunger.",
+    "Animals speak and form societies, with lions at the top and hyenas as outcasts."
+  ],
+  "species": [
+    "lion",
+    "hyena",
+    "meerkat",
+    "warthog"
+  ],
+  "classes": [
+    "king",
+    "prince",
+    "lioness hunter",
+    "outcast"
+  ],
+  "places": [
+    {
+      "name": "Pride Lands",
+      "desc": "A once-lush savanna now turning barren under a cruel ruler."
+    },
+    {
+      "name": "Jungle oasis",
+      "desc": "A hidden green refuge far from the Pride Lands where Simba escapes his past."
+    }
+  ]
+}

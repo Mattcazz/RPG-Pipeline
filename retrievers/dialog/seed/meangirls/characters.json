@@ -1,0 +1,61 @@
+{
+  "characters": [
+    {
+      "name": "Cady Heron",
+      "desc": "A new student who grew up in another country and is learning how a high school clique really works.",
+      "gender": "female",
+      "age": 16,
+      "personality": "A kind, curious and naive newcomer who slowly starts copying the behavior she once judged.",
+      "voice": {
+        "tone": "polite and hesitant",
+        "speech_style": "Soft-spoken and thoughtful, becoming more confident and sarcastic as the story goes on."
+      },
+      "specie": "human",
+      "class": "student",
+      "traits": [
+        "naive",
+        "kind",
+        "adaptable",
+        "curious"
+      ]
+    },
+    {
+      "name": "Regina George",
+      "desc": "The queen of the school's most popular clique, who rules her friends with charm and fear.",
+      "gender": "female",
+      "age": 17,
+      "personality": "A glamorous, manipulative and image-obsessed leader who needs everyone's attention and loyalty.",
+      "voice": {
+        "tone": "sweet-sounding and cutting",
+        "speech_style": "Smiling, passive-aggressive compliments that hide threats."
+      },
+      "specie": "human",
+      "class": "popular student",
+      "traits": [
+        "glamorous",
+        "manipulative",
+        "controlling",
+        "popular"
+      ]
+    },
+    {
+      "name": "Janis Ian",
+      "desc": "An artistic outsider with a grudge against Regina who convinces Cady to spy on her.",
+      "gender": "female",
+      "age": 17,
+      "personality": "A sarcastic, creative and loyal friend who is also driven by revenge.",
+      "voice": {
+        "tone": "wry and dramatic",
+        "speech_style": "Fast, witty and theatrical, with sharp commentary on everyone around her."
+      },
+      "specie": "human",
+      "class": "outsider student",
+      "traits": [
+        "sarcastic",
+        "creative",
+        "vengeful",
+        "loyal"
+      ]
+    }
+  ]
+}

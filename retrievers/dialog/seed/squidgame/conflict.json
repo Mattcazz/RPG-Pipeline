@@ -1,0 +1,30 @@
+{
+  "conflict": "Before a team game, the players must form groups of ten. Sang-woo wants to choose the strongest members and use cold strategy, Gi-hun wants to include everyone who needs a place, and Sae-byeok distrusts both and wants to avoid depending on anyone.",
+  "conflict_genre": [
+    "drama",
+    "action"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Seong Gi-hun",
+        "Cho Sang-woo"
+      ],
+      "description": "Childhood friends; Gi-hun trusts him fully while Sang-woo's strategies keep testing their friendship."
+    },
+    {
+      "characters": [
+        "Seong Gi-hun",
+        "Kang Sae-byeok"
+      ],
+      "description": "Cautious allies; Gi-hun tries to befriend her and she slowly lets him closer."
+    },
+    {
+      "characters": [
+        "Cho Sang-woo",
+        "Kang Sae-byeok"
+      ],
+      "description": "Wary rivals; Sang-woo sees her as a useful asset while she suspects his calculations."
+    }
+  ]
+}

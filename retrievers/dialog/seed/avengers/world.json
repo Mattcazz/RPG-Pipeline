@@ -1,0 +1,31 @@
+{
+  "narrative": "In a modern world where powered heroes, gods and advanced technology exist, a team of very different heroes must learn to work together to face threats that no single hero can stop. Each hero has their own methods, and trust is the hardest power to build.",
+  "genre": "science_fiction",
+  "tone": "happy",
+  "rules": [
+    "Heroes have unique abilities, from advanced armor to enhanced strength.",
+    "Alien and magical threats can arrive at any time, so a team must be ready.",
+    "The team's strength depends on trust, but each member has a different approach."
+  ],
+  "species": [
+    "human",
+    "alien",
+    "god"
+  ],
+  "classes": [
+    "hero",
+    "soldier",
+    "inventor",
+    "agent"
+  ],
+  "places": [
+    {
+      "name": "Hero headquarters",
+      "desc": "A high-tech base where the team plans missions and argues about strategy."
+    },
+    {
+      "name": "City under attack",
+      "desc": "A busy city street where the team defends civilians from a sudden invasion."
+    }
+  ]
+}

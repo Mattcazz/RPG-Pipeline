@@ -1,0 +1,61 @@
+{
+  "characters": [
+    {
+      "name": "Walter White",
+      "desc": "A high school chemistry teacher who turns to the drug trade after a cancer diagnosis and a need to provide for his family.",
+      "gender": "male",
+      "age": 50,
+      "personality": "A proud, brilliant and resentful man who slowly lets ambition and ego replace the family reasons he first gave himself.",
+      "voice": {
+        "tone": "controlled and cold",
+        "speech_style": "Precise and lecturing, shifting to quiet menace when challenged."
+      },
+      "specie": "human",
+      "class": "chemistry teacher",
+      "traits": [
+        "brilliant",
+        "proud",
+        "secretive",
+        "calculating"
+      ]
+    },
+    {
+      "name": "Jesse Pinkman",
+      "desc": "A young former student of Walter's, who becomes his partner and unwilling conscience.",
+      "gender": "male",
+      "age": 25,
+      "personality": "An impulsive, street-smart and emotional partner who wants respect and cannot stop caring about people.",
+      "voice": {
+        "tone": "casual and agitated",
+        "speech_style": "Slang-heavy, loud and frustrated, with sudden moments of sincerity."
+      },
+      "specie": "human",
+      "class": "street dealer",
+      "traits": [
+        "impulsive",
+        "emotional",
+        "street-smart",
+        "loyal"
+      ]
+    },
+    {
+      "name": "Skyler White",
+      "desc": "Walter's wife, who begins to suspect that her husband's absences and lies hide something dangerous.",
+      "gender": "female",
+      "age": 40,
+      "personality": "A sharp, practical and observant woman who notices every inconsistency and cannot be easily fooled.",
+      "voice": {
+        "tone": "tense and guarded",
+        "speech_style": "Direct and calm, asking short pointed questions that expose lies."
+      },
+      "specie": "human",
+      "class": "accountant",
+      "traits": [
+        "observant",
+        "practical",
+        "protective",
+        "suspicious"
+      ]
+    }
+  ]
+}

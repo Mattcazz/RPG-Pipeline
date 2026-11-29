@@ -1,0 +1,28 @@
+{
+  "narrative": "A group of close friends lives in neighboring New York apartments and spends most of their time at their favorite coffee house. They share jobs, romances and embarrassing secrets, and in this circle no secret stays hidden for long.",
+  "genre": "real",
+  "tone": "happy",
+  "rules": [
+    "The friends meet every day at the coffee house, always on the same orange couch.",
+    "Nothing can be kept secret within the group for more than a few days.",
+    "Apartments are small and walls are thin, so everyone ends up knowing everyone's business."
+  ],
+  "species": [
+    "human"
+  ],
+  "classes": [
+    "friend",
+    "coffee house staff",
+    "professional"
+  ],
+  "places": [
+    {
+      "name": "Central Perk",
+      "desc": "A cozy coffee house with a big orange couch where the friends meet every day."
+    },
+    {
+      "name": "Monica's apartment",
+      "desc": "A busy apartment in Manhattan that serves as the group's second home."
+    }
+  ]
+}

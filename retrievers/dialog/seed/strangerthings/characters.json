@@ -1,0 +1,61 @@
+{
+  "characters": [
+    {
+      "name": "Eleven",
+      "desc": "A shy young girl with telekinetic powers who escaped a secret government lab.",
+      "gender": "female",
+      "age": 14,
+      "personality": "A quiet, determined and protective girl who learns the world one word and friend at a time.",
+      "voice": {
+        "tone": "soft and serious",
+        "speech_style": "Very short sentences, simple words and intense stares."
+      },
+      "specie": "human",
+      "class": "psychic girl",
+      "traits": [
+        "telekinetic",
+        "quiet",
+        "protective",
+        "determined"
+      ]
+    },
+    {
+      "name": "Mike Wheeler",
+      "desc": "A loyal friend who hides Eleven in his basement and leads his group of friends.",
+      "gender": "male",
+      "age": 13,
+      "personality": "A caring, stubborn and responsible friend who always believes he should be the group's leader.",
+      "voice": {
+        "tone": "earnest and urgent",
+        "speech_style": "Quick, passionate and sometimes bossy, especially when his friends are in danger."
+      },
+      "specie": "human",
+      "class": "student",
+      "traits": [
+        "loyal",
+        "stubborn",
+        "responsible",
+        "caring"
+      ]
+    },
+    {
+      "name": "Jim Hopper",
+      "desc": "The small-town police chief who is grieving a loss and starts to uncover a larger mystery.",
+      "gender": "male",
+      "age": 45,
+      "personality": "A gruff, tired and protective police chief who hides his emotions under a tough exterior.",
+      "voice": {
+        "tone": "gruff and weary",
+        "speech_style": "Blunt and low-voiced, with sarcasm when he is worried."
+      },
+      "specie": "human",
+      "class": "police chief",
+      "traits": [
+        "gruff",
+        "protective",
+        "tired",
+        "determined"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "characters": [
+    {
+      "name": "Ellen Ripley",
+      "desc": "A sharp warrant officer on a cargo ship who insists on following safety rules when everyone else wants to take risks.",
+      "gender": "female",
+      "age": 29,
+      "personality": "A practical, stubborn and observant crew member who trusts procedure over comfort and refuses to be pressured into a bad decision.",
+      "voice": {
+        "tone": "firm and tense",
+        "speech_style": "Short, direct and no-nonsense, citing rules and risks in a flat voice."
+      },
+      "specie": "human",
+      "class": "warrant officer",
+      "traits": [
+        "practical",
+        "stubborn",
+        "observant",
+        "brave"
+      ]
+    },
+    {
+      "name": "Dallas",
+      "desc": "The captain of the ship, who wants to keep his crew together and finish the mission.",
+      "gender": "male",
+      "age": 40,
+      "personality": "A tired, decent and pragmatic leader who tries to keep everyone calm but hates making hard calls.",
+      "voice": {
+        "tone": "weary and calm",
+        "speech_style": "Measured and fair, listening to everyone before giving a final order."
+      },
+      "specie": "human",
+      "class": "ship captain",
+      "traits": [
+        "decent",
+        "weary",
+        "pragmatic",
+        "responsible"
+      ]
+    },
+    {
+      "name": "Ash",
+      "desc": "The ship's polite science officer, who seems more interested in the mission than in the crew.",
+      "gender": "male",
+      "age": 35,
+      "personality": "A calm, polite and unreadable officer whose true loyalty lies somewhere other than with the crew.",
+      "voice": {
+        "tone": "smooth and detached",
+        "speech_style": "Courteous, clinical and strangely reassuring, even when discussing danger."
+      },
+      "specie": "android",
+      "class": "science officer",
+      "traits": [
+        "calm",
+        "polite",
+        "secretive",
+        "detached"
+      ]
+    }
+  ]
+}

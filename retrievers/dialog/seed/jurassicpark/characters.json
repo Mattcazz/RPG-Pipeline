@@ -1,0 +1,61 @@
+{
+  "characters": [
+    {
+      "name": "Alan Grant",
+      "desc": "A paleontologist who studies dinosaurs in the dirt and distrusts the idea of recreating them.",
+      "gender": "male",
+      "age": 40,
+      "personality": "A practical, grumpy and thoughtful scientist who respects nature and doubts bold technology.",
+      "voice": {
+        "tone": "stern and calm",
+        "speech_style": "Plain-spoken and logical, with little patience for showmanship."
+      },
+      "specie": "human",
+      "class": "paleontologist",
+      "traits": [
+        "practical",
+        "grumpy",
+        "observant",
+        "cautious"
+      ]
+    },
+    {
+      "name": "Ellie Sattler",
+      "desc": "A paleobotanist who is as brave as she is scientific and notices details others miss.",
+      "gender": "female",
+      "age": 30,
+      "personality": "A smart, bold and direct scientist who stays calm when others panic.",
+      "voice": {
+        "tone": "focused and brisk",
+        "speech_style": "Clear, confident and quick, with firm answers."
+      },
+      "specie": "human",
+      "class": "paleobotanist",
+      "traits": [
+        "smart",
+        "bold",
+        "observant",
+        "level-headed"
+      ]
+    },
+    {
+      "name": "Ian Malcolm",
+      "desc": "A flamboyant mathematician who warns that the park's control systems are bound to fail.",
+      "gender": "male",
+      "age": 38,
+      "personality": "A witty, dramatic and skeptical expert who enjoys being the one who warned everyone first.",
+      "voice": {
+        "tone": "ironic and theatrical",
+        "speech_style": "Charming, sarcastic and full of dramatic pauses and warnings."
+      },
+      "specie": "human",
+      "class": "mathematician",
+      "traits": [
+        "witty",
+        "skeptical",
+        "dramatic",
+        "charming"
+      ]
+    }
+  ]
+}

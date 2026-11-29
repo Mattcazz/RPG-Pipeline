@@ -1,0 +1,42 @@
+{
+  "characters": [
+    {
+      "name": "Neo",
+      "desc": "A quiet programmer who discovers his everyday life is a simulation and that he may be the one to free humanity.",
+      "gender": "male",
+      "age": 29,
+      "personality": "A curious, doubtful and quietly stubborn man who struggles to believe he is special.",
+      "voice": {
+        "tone": "uncertain and quiet",
+        "speech_style": "Short, hesitant questions that grow more direct as he learns the truth."
+      },
+      "specie": "human",
+      "class": "hacker",
+      "traits": [
+        "curious",
+        "doubtful",
+        "stubborn",
+        "resilient"
+      ]
+    },
+    {
+      "name": "Morpheus",
+      "desc": "A rebel captain who believes Neo is the prophesied savior and leads a crew of freed humans.",
+      "gender": "male",
+      "age": 45,
+      "personality": "A calm, charismatic and unshakeable leader whose faith in the prophecy never wavers.",
+      "voice": {
+        "tone": "slow and resonant",
+        "speech_style": "Measured, philosophical and speaks in metaphors and questions."
+      },
+      "specie": "human",
+      "class": "rebel captain",
+      "traits": [
+        "charismatic",
+        "faithful",
+        "calm",
+        "visionary"
+      ]
+    }
+  ]
+}

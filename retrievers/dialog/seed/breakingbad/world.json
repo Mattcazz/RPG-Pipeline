@@ -1,0 +1,29 @@
+{
+  "narrative": "In a sun-baked city in the American Southwest, an ordinary teacher turns into a feared criminal figure. Drug dealers, cartels and the law operate in the shadows of suburban neighborhoods, and every lie leads to a bigger one.",
+  "genre": "real",
+  "tone": "dark",
+  "rules": [
+    "Every lie must be covered by a bigger lie, and one mistake can cost a life.",
+    "The drug trade is ruled by violence, and rival dealers and cartels do not forgive weakness.",
+    "Reputation and fear are the currency of the criminal underworld."
+  ],
+  "species": [
+    "human"
+  ],
+  "classes": [
+    "teacher",
+    "drug dealer",
+    "law enforcement",
+    "family member"
+  ],
+  "places": [
+    {
+      "name": "Desert hideout",
+      "desc": "A remote stretch of desert where the partners hide their secret work far from curious eyes."
+    },
+    {
+      "name": "White household",
+      "desc": "A modest suburban home where Walter keeps up a normal family life while hiding his double life."
+    }
+  ]
+}

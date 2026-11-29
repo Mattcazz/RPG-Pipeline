@@ -1,0 +1,30 @@
+{
+  "conflict": "On the deck of a stolen ship, Will demands that Jack help him rescue Elizabeth from pursuers, and Jack tries to turn the situation into a profitable deal. Elizabeth refuses to wait for rescue and decides to take action herself, forcing both men to decide who they trust.",
+  "conflict_genre": [
+    "action",
+    "comedy"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Jack Sparrow",
+        "Will Turner"
+      ],
+      "description": "Unlikely partners; Will wants honor and a rescue, while Jack wants a profitable escape."
+    },
+    {
+      "characters": [
+        "Jack Sparrow",
+        "Elizabeth Swann"
+      ],
+      "description": "Wary allies; Jack respects her cleverness while she distrusts his tricks."
+    },
+    {
+      "characters": [
+        "Will Turner",
+        "Elizabeth Swann"
+      ],
+      "description": "Childhood friends who care deeply about each other; Will wants to protect her and she insists on fighting."
+    }
+  ]
+}

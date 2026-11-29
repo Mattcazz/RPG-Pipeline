@@ -1,0 +1,16 @@
+{
+  "conflict": "A shiny new space ranger toy arrives and instantly steals the attention of the child, and the other toys. Woody, afraid of being replaced, tries to get rid of Buzz, who still does not realize that he is only a toy, leading both of them into trouble outside the room.",
+  "conflict_genre": [
+    "comedy",
+    "drama"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Woody",
+        "Buzz Lightyear"
+      ],
+      "description": "Rivals turned friends; Woody fears being replaced while Buzz stays naively heroic."
+    }
+  ]
+}

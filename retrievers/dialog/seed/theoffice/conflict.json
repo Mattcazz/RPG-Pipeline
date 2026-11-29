@@ -1,0 +1,29 @@
+{
+  "conflict": "Michael announces a mandatory team-building meeting and demands everyone's total enthusiasm. Dwight enforces his rules with military seriousness, while Jim secretly pranks Dwight to see how far he will go before Michael notices.",
+  "conflict_genre": [
+    "comedy"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Michael Scott",
+        "Dwight Schrute"
+      ],
+      "description": "Boss and loyal subordinate; Dwight obeys Michael blindly while Michael relies on him and enjoys the admiration."
+    },
+    {
+      "characters": [
+        "Michael Scott",
+        "Jim Halpert"
+      ],
+      "description": "Boss and clever employee; Jim humors Michael but quietly rolls his eyes at his ideas."
+    },
+    {
+      "characters": [
+        "Jim Halpert",
+        "Dwight Schrute"
+      ],
+      "description": "Desk neighbors and rivals; Jim relentlessly pranks Dwight, who treats each prank as a serious threat."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Mike Wheeler",
+      "text": "Eleven, stay in the basement. No one can know you're here. I'll make sure nobody finds you."
+    },
+    {
+      "speaker": "Eleven",
+      "text": "Danger. Close. Something is coming. I feel it."
+    },
+    {
+      "speaker": "Mike Wheeler",
+      "text": "Don't worry, I'll protect you. I've got the whole plan figured out. We just have to stay quiet and stay hidden."
+    },
+    {
+      "speaker": "Jim Hopper",
+      "text": "Mike. Open the door. I know something strange is going on in this town, and I think you know more than you're saying."
+    },
+    {
+      "speaker": "Mike Wheeler",
+      "text": "Chief Hopper? Uh, there's nothing going on. Just kids playing games. Very normal, very boring."
+    },
+    {
+      "speaker": "Jim Hopper",
+      "text": "A kid hiding in a basement is not normal, Mike. Where is she? The girl everyone is looking for."
+    },
+    {
+      "speaker": "Eleven",
+      "text": "No. Do not tell. Bad people. They will hurt everyone."
+    },
+    {
+      "speaker": "Jim Hopper",
+      "text": "I'm not one of the bad guys, kid. I'm just trying to keep this town safe. Let me help you."
+    },
+    {
+      "speaker": "Mike Wheeler",
+      "text": "Why should we trust you? Every adult keeps saying everything's fine, and it's obviously not."
+    },
+    {
+      "speaker": "Jim Hopper",
+      "text": "Because I'm tired of pretending it's fine. Now tell me what's hunting her, and I'll do what I can to stop it."
+    }
+  ]
+}

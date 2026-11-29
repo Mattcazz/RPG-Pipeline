@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Cersei Lannister",
+      "text": "Brother. You were quick to come when I summoned you. Almost as if you had nothing to hide."
+    },
+    {
+      "speaker": "Tyrion Lannister",
+      "text": "I always come when my queen calls, Cersei. It's the only way I keep my head attached to my shoulders."
+    },
+    {
+      "speaker": "Cersei Lannister",
+      "text": "There are rumors that you whisper with my enemies. Rumors that you plot behind these walls."
+    },
+    {
+      "speaker": "Tyrion Lannister",
+      "text": "Rumors, rumors. In this castle, people whisper about everything. Yesterday I heard I was secretly a dragon in disguise."
+    },
+    {
+      "speaker": "Cersei Lannister",
+      "text": "Do not mock me. I am the queen, and I will not tolerate a traitor, not even one who shares my blood."
+    },
+    {
+      "speaker": "Tyrion Lannister",
+      "text": "If I wished to betray you, sister, I would have done it with more style, and probably a better bottle of wine."
+    },
+    {
+      "speaker": "Cersei Lannister",
+      "text": "Your wit will not save you if I discover any slip. Tell me plainly: whom have you spoken to?"
+    },
+    {
+      "speaker": "Tyrion Lannister",
+      "text": "I have spoken to servants, scribes and a very confused cook. If that's treason, then half the castle is guilty."
+    },
+    {
+      "speaker": "Cersei Lannister",
+      "text": "I am watching you, Tyrion. One slip, one lie, and you will wish you had stayed away from my court."
+    },
+    {
+      "speaker": "Tyrion Lannister",
+      "text": "Then I'll be sure to speak very carefully, Your Grace, and drink even more carefully."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Morpheus",
+      "text": "Neo, I'm going to offer you a choice. One option is to return to your life and remain comfortable. The other is to learn the truth."
+    },
+    {
+      "speaker": "Neo",
+      "text": "What truth? I don't understand. My life is normal. I go to work. I sleep. I wake up."
+    },
+    {
+      "speaker": "Morpheus",
+      "text": "Exactly. And have you never felt that something is wrong? That the world is a cage you can't quite see?"
+    },
+    {
+      "speaker": "Neo",
+      "text": "Sometimes. I thought it was just stress. Or too little sleep. Maybe I'm just tired of everything."
+    },
+    {
+      "speaker": "Morpheus",
+      "text": "You're not tired, Neo. You're awake somewhere deep inside, and you've been waiting for someone to show you the door."
+    },
+    {
+      "speaker": "Neo",
+      "text": "And you think I'm the one you're looking for? Why would I be? I'm nobody."
+    },
+    {
+      "speaker": "Morpheus",
+      "text": "I believe you are the one who can free us. But belief is not enough. You must choose to believe it yourself."
+    },
+    {
+      "speaker": "Neo",
+      "text": "I'm scared. If I do this, there's no going back, is there?"
+    },
+    {
+      "speaker": "Morpheus",
+      "text": "No. There isn't. And time is running out, Neo. Every moment you hesitate, others remain asleep."
+    },
+    {
+      "speaker": "Neo",
+      "text": "Then show me. I don't know if I'm ready, but I can't keep living like this."
+    }
+  ]
+}

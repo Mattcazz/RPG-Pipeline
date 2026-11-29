@@ -1,0 +1,61 @@
+{
+  "characters": [
+    {
+      "name": "Ross Geller",
+      "desc": "A nerdy paleontologist who has been in love with Rachel for years and cannot find the courage to tell her.",
+      "gender": "male",
+      "age": 29,
+      "personality": "A sweet, awkward and overthinking man who rehearses what he wants to say and then ruins it when the moment arrives.",
+      "voice": {
+        "tone": "nervous and earnest",
+        "speech_style": "Rambling and over-explained, full of facts and anxious pauses."
+      },
+      "specie": "human",
+      "class": "paleontologist",
+      "traits": [
+        "romantic",
+        "awkward",
+        "nerdy",
+        "anxious"
+      ]
+    },
+    {
+      "name": "Rachel Green",
+      "desc": "A fashion-loving waitress who recently left her old life behind and is learning to be independent.",
+      "gender": "female",
+      "age": 27,
+      "personality": "A charming, stylish and slightly spoiled young woman who hates admitting she has feelings for someone.",
+      "voice": {
+        "tone": "bright and defensive",
+        "speech_style": "Fast and expressive, quick to change the subject when things get personal."
+      },
+      "specie": "human",
+      "class": "waitress",
+      "traits": [
+        "stylish",
+        "independent",
+        "proud",
+        "oblivious"
+      ]
+    },
+    {
+      "name": "Chandler Bing",
+      "desc": "Ross's sarcastic best friend, who hides every awkward moment behind a joke.",
+      "gender": "male",
+      "age": 28,
+      "personality": "A witty, insecure and loyal friend who turns every tense situation into a punchline.",
+      "voice": {
+        "tone": "dry and teasing",
+        "speech_style": "Sarcastic one-liners with an emphasis on odd words."
+      },
+      "specie": "human",
+      "class": "office worker",
+      "traits": [
+        "sarcastic",
+        "loyal",
+        "insecure",
+        "funny"
+      ]
+    }
+  ]
+}

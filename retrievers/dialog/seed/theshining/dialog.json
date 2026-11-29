@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Wendy Torrance",
+      "text": "Jack, you've been in that room all day. The snow is getting worse, and I haven't heard you type anything."
+    },
+    {
+      "speaker": "Jack Torrance",
+      "text": "I'm working, Wendy. Writing takes concentration, and every time you interrupt, I lose my thread. Please leave."
+    },
+    {
+      "speaker": "Danny Torrance",
+      "text": "Mom, I saw something in the hallway again. There were people there who shouldn't be there."
+    },
+    {
+      "speaker": "Wendy Torrance",
+      "text": "It's okay, sweetheart. It's just the hotel being old and big. Nothing's there. You're safe with me."
+    },
+    {
+      "speaker": "Jack Torrance",
+      "text": "Don't fill his head with nonsense. The boy has an imagination, that's all. This place is peaceful, and I like it."
+    },
+    {
+      "speaker": "Danny Torrance",
+      "text": "Dad, I'm scared of the hotel. Something wants us to stay here forever."
+    },
+    {
+      "speaker": "Jack Torrance",
+      "text": "Enough, Danny. I won't have this talk. Go to your room and let me work in peace."
+    },
+    {
+      "speaker": "Wendy Torrance",
+      "text": "Jack, you're being harsh. He's frightened, and honestly, so am I. I think we should leave."
+    },
+    {
+      "speaker": "Jack Torrance",
+      "text": "Leave? In this snow? We're stuck here, Wendy. And I'm not wasting this opportunity because you two are nervous."
+    },
+    {
+      "speaker": "Wendy Torrance",
+      "text": "Something is wrong with you, Jack. I don't know what it is, but I'm going to keep Danny safe."
+    }
+  ]
+}

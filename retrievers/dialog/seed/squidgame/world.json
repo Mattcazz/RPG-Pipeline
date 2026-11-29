@@ -1,0 +1,28 @@
+{
+  "narrative": "Hundreds of people in deep debt are secretly recruited to compete in children's games on a remote island for a giant cash prize. Each game is deadly, masked guards enforce the rules and the winner is the only one who leaves alive with the money.",
+  "genre": "real",
+  "tone": "dark",
+  "rules": [
+    "Players who lose a game are eliminated permanently.",
+    "Masked guards enforce the rules, and no player may attack them or escape.",
+    "The prize money grows with each eliminated player and goes to the last survivor."
+  ],
+  "species": [
+    "human"
+  ],
+  "classes": [
+    "player",
+    "guard",
+    "organizer"
+  ],
+  "places": [
+    {
+      "name": "Game arena",
+      "desc": "A giant colorful playground built to look innocent where each deadly game takes place."
+    },
+    {
+      "name": "Dormitory",
+      "desc": "A huge shared room with bunk beds where the players eat, sleep and plan between games."
+    }
+  ]
+}

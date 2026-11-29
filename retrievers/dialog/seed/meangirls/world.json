@@ -1,0 +1,28 @@
+{
+  "narrative": "An American high school is divided into rigid social groups, and the most feared one is a trio of glamorous girls known as the Plastics. Popularity decides who gets invited, who is ignored and who is quietly destroyed by rumors.",
+  "genre": "real",
+  "tone": "happy",
+  "rules": [
+    "Every clique has its own lunch table and strangers are not welcome at it.",
+    "Rumors spread through the hallways within hours and can ruin anyone's reputation.",
+    "The most popular group has unwritten dress rules that everyone must follow, such as wearing pink on certain days."
+  ],
+  "species": [
+    "human"
+  ],
+  "classes": [
+    "popular student",
+    "outsider student",
+    "teacher"
+  ],
+  "places": [
+    {
+      "name": "School cafeteria",
+      "desc": "A noisy lunchroom where every clique owns a table and every glance has a meaning."
+    },
+    {
+      "name": "Regina's house",
+      "desc": "A polished suburban home where the popular girls hang out away from other students."
+    }
+  ]
+}

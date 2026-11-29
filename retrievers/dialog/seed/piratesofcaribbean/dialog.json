@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Will Turner",
+      "text": "Captain Sparrow, those ships are closing in and Elizabeth is in danger. You must help me, or I'll take the helm myself."
+    },
+    {
+      "speaker": "Jack Sparrow",
+      "text": "Help is such a strong word, young master Turner. I prefer the term 'mutually beneficial arrangement with a reasonable fee'."
+    },
+    {
+      "speaker": "Elizabeth Swann",
+      "text": "Neither of you needs to rescue me. I can fight, and I'd rather you two stop arguing and give me a sword."
+    },
+    {
+      "speaker": "Will Turner",
+      "text": "Elizabeth, it's too dangerous. Let me protect you. It's the honorable thing to do."
+    },
+    {
+      "speaker": "Elizabeth Swann",
+      "text": "Honor won't steer this ship, Will. I'm joining the fight, whether you like it or not."
+    },
+    {
+      "speaker": "Jack Sparrow",
+      "text": "I like her. She's very decisive. Which is good, because I'm very indecisive, and I need a balance of power."
+    },
+    {
+      "speaker": "Will Turner",
+      "text": "Jack, we don't have time for your tricks. Either help us, or tell us your price."
+    },
+    {
+      "speaker": "Jack Sparrow",
+      "text": "The price is simple: a small cut of any treasure we find, and no questions about where I put the compass."
+    },
+    {
+      "speaker": "Elizabeth Swann",
+      "text": "Fine. Deal. Now raise the sails before those ships board us, Captain."
+    },
+    {
+      "speaker": "Jack Sparrow",
+      "text": "Captain! She called me Captain! Will, I'm keeping her."
+    }
+  ]
+}

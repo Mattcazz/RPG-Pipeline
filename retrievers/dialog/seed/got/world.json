@@ -1,0 +1,31 @@
+{
+  "narrative": "In a medieval continent of great noble houses, kingdoms fight for a single iron throne while ancient dangers stir in the cold north. Alliances are made through marriage and broken through betrayal, and power belongs to those who are willing to pay any price for it.",
+  "genre": "fantasy",
+  "tone": "dark",
+  "rules": [
+    "The noble houses rule their lands and swear loyalty to the king, but those oaths are often broken.",
+    "Betrayal and political schemes are as deadly as swords, and a single mistake in court can cost a head.",
+    "Winters last for years and summers are never guaranteed, so lords must always prepare for hard times."
+  ],
+  "species": [
+    "human",
+    "dragon"
+  ],
+  "classes": [
+    "king",
+    "queen",
+    "noble",
+    "knight",
+    "commoner"
+  ],
+  "places": [
+    {
+      "name": "Red Keep",
+      "desc": "The royal castle on a hill overlooking the capital, full of whispers, spies and secret corridors."
+    },
+    {
+      "name": "Throne room",
+      "desc": "A great hall where the iron throne sits and where the fates of kingdoms are decided."
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "narrative": "In the age of sail, pirates, navy officers and cursed crews battle across the Caribbean for treasure and freedom. Legends of magic curses and ghostly ships are real, and every sea captain is either hunting treasure or running from the law.",
+  "genre": "fantasy",
+  "tone": "happy",
+  "rules": [
+    "Pirates live by a loose code that is more like guidelines than real law.",
+    "Cursed treasure carries supernatural consequences for those who steal it.",
+    "The navy hunts pirates, and anyone found aiding one can be arrested."
+  ],
+  "species": [
+    "human",
+    "cursed undead"
+  ],
+  "classes": [
+    "pirate",
+    "navy officer",
+    "blacksmith",
+    "governor"
+  ],
+  "places": [
+    {
+      "name": "Pirate ship deck",
+      "desc": "The deck of a battered ship sailing the open sea, where captains make deals and swords are drawn."
+    },
+    {
+      "name": "Port town",
+      "desc": "A busy harbor town with taverns and docks where pirates, sailors and officers cross paths."
+    }
+  ]
+}

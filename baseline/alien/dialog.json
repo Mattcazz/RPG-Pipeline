@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Dallas",
+      "text": "Ripley, open the airlock. Our crew member is injured, and he needs medical attention right now."
+    },
+    {
+      "speaker": "Ellen Ripley",
+      "text": "I can't, Captain. Quarantine rules are clear: anyone returning from a dangerous mission has to wait before entering the ship."
+    },
+    {
+      "speaker": "Dallas",
+      "text": "He might die out there, Ripley. I know the rules, but he's one of us. We can't just leave him in the cold."
+    },
+    {
+      "speaker": "Ellen Ripley",
+      "text": "And if he's carrying something dangerous? We're millions of miles from help. One mistake and we all pay for it."
+    },
+    {
+      "speaker": "Ash",
+      "text": "Captain, I believe the risk is manageable. I can run basic scans once he is inside. It is the most efficient solution."
+    },
+    {
+      "speaker": "Ellen Ripley",
+      "text": "Efficient for who, Ash? You're willing to risk the whole crew for a quick fix. Something's off about that."
+    },
+    {
+      "speaker": "Ash",
+      "text": "I am only considering the best outcome for the mission. A crew member's life is a valuable asset, and so is information."
+    },
+    {
+      "speaker": "Dallas",
+      "text": "I don't like it either, Ripley, but I can't leave a man behind. I have to make the call. Open it."
+    },
+    {
+      "speaker": "Ellen Ripley",
+      "text": "Then it's on your head, Captain. Remember that I said no, and I'll say it again if it goes wrong."
+    },
+    {
+      "speaker": "Ash",
+      "text": "The door is opening. Let us hope that this decision does not lead to regret."
+    }
+  ]
+}

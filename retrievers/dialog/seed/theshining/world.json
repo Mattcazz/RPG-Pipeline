@@ -1,0 +1,29 @@
+{
+  "narrative": "A huge, remote hotel closes for the winter and is left in the care of one family, cut off from the world by heavy snow. The hotel has a violent past, and its empty halls slowly drive its isolated residents toward paranoia and violence.",
+  "genre": "horror",
+  "tone": "dark",
+  "rules": [
+    "The hotel is snowed in during winter, and there is no way to leave or call for help.",
+    "The hotel's dark past affects the people inside and amplifies their worst traits.",
+    "Some people, especially children, can sense things that others cannot."
+  ],
+  "species": [
+    "human",
+    "ghost"
+  ],
+  "classes": [
+    "caretaker",
+    "family member",
+    "ghost"
+  ],
+  "places": [
+    {
+      "name": "Grand hotel",
+      "desc": "A huge, empty mountain hotel with long corridors and a haunted history."
+    },
+    {
+      "name": "Empty hallway",
+      "desc": "A long, silent hallway where Danny sees disturbing visions of the past."
+    }
+  ]
+}

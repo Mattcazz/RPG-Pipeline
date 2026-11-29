@@ -1,0 +1,16 @@
+{
+  "conflict": "Morpheus offers Neo a choice: remain in his comfortable but false life, or learn the truth about the simulation and join the fight. Neo is scared and doubts he is the person Morpheus believes he is, while Morpheus insists time is running out.",
+  "conflict_genre": [
+    "drama",
+    "action"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Neo",
+        "Morpheus"
+      ],
+      "description": "Student and mentor; Morpheus believes in Neo completely while Neo struggles to believe in himself."
+    }
+  ]
+}
