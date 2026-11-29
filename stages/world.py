@@ -1,3 +1,5 @@
+import os
+
 from stages.stage import SCHEMAS_DIR, Stage
 
 SYSTEM_PROMPT = """
@@ -35,7 +37,7 @@ USER_PROMPT = """
 
 class World(Stage):
     name = "world"
-    model = "qwen3:4b"
+    model = os.getenv("WORLD_MODEL", "qwen3:4b")
     system_prompt = SYSTEM_PROMPT 
     user_prompt = USER_PROMPT 
     filename = "world.json"

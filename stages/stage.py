@@ -1,7 +1,11 @@
 import json
 from pathlib import Path
 
+from dotenv import load_dotenv
+
 from llm import run_llm
+
+load_dotenv()  # so the stages can read their model from .env when they are defined
 
 SCHEMAS_DIR = Path(__file__).resolve().parent.parent / "schemas"
 
@@ -14,18 +18,17 @@ class Stage:
     """
 
     name: str
-    model: str
+    model: str  # Ollama model; each stage reads it from its own .env variable
     system_prompt: str
     user_prompt: str
     filename: str  # artifact name, used in the run folder and in the baseline folder
     schema_path: Path  # JSON schema that constrains the model output
     params: dict = {}
 
-    def __init__(self, out_dir, run_id, metadata=None, model=None):
+    def __init__(self, out_dir, run_id, metadata=None):
         self.out_dir = Path(out_dir)  # folder of this run, e.g. output/<run_id>/
         self.run_id = run_id
         self.extra_metadata = metadata or {}
-        self.model = model if model is not None else self.model
 
     def build_prompt(self, **inputs):
         """Turn the inputs into the user prompt. Override for custom prompts."""

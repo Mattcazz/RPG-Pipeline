@@ -20,7 +20,7 @@ idea ─▶ world ─▶ characters ─▶ conflict ─▶ dialog
    docker compose down       # stops everything; models and data stay in Docker volumes
    docker compose down -v    # also deletes the models and the data
    ```
-   - The models in `PULL_MODELS` (`.env`, default `qwen3:4b nomic-embed-text`) are downloaded on start. Add a model there if a stage starts using one. Models already downloaded are not fetched again.
+   - The models set in `.env` (`WORLD_MODEL`, `CHARACTERS_MODEL`, `CONFLICT_MODEL`, `DIALOG_MODEL`, `EMBED_MODEL`) are downloaded on start; unset ones use the defaults. Models already downloaded are not fetched again.
    - Ollama in Docker runs on the CPU, so `qwen3:4b` is slower than on a GPU.
    - If you already run Ollama on your machine, start only MongoDB with `docker compose up -d mongo`. Or keep both and set `OLLAMA_PORT` (and `OLLAMA_URL`) in `.env` to avoid the port clash.
    - The MongoDB collections (`inputs`, `dialogs`) are created by the Python code, not by Docker: `db/mongo.py` has `ensure_schema()`, which runs on the first connection and is safe to repeat. Changing the schema there needs no data wipe.
@@ -38,22 +38,9 @@ python pipeline.py --live dialog -n 5                         # 5 runs in a row 
 python pipeline.py --live dialog -n 5 --run-id exp            # 5 runs: exp-1 ... exp-5
 ```
 
-### Running specific models
+### Choosing the models
 
-By default, qwen3:4b is chosen for all stages
-
-`--llm-model` selects a different default model for all stages
-
-You may also specify a specific model for a specific stage, these options take priority over the default set with `--llm-model`
-
-`--llm-model-world` selects the LLM model that will be used for the world stage
-
-`--llm-model-characters` selects the LLM model that will be used for the world stage
-
-`--llm-model-conflict` selects the LLM model that will be used for the world stage
-
-`--llm-model-dialog` selects the LLM model that will be used for the world stage
-
+Each stage reads its Ollama model from `.env`: `WORLD_MODEL`, `CHARACTERS_MODEL`, `CONFLICT_MODEL` and `DIALOG_MODEL`. A stage with no variable uses `qwen3:4b`. `docker compose up -d` downloads the models you set, so change `.env` and run it again before using a new model.
 
 ### Live vs baseline
 
@@ -87,7 +74,7 @@ A stage is a class that sets a few attributes:
 ```python
 class Dialog(Stage):
     name = "dialog-writer"
-    model = "qwen3:4b"
+    model = os.getenv("DIALOG_MODEL", "qwen3:4b")   # from .env
     system_prompt = SYSTEM_PROMPT
     user_prompt = USER_PROMPT          # template filled with the stage's inputs
     filename = "dialog.json"

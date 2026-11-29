@@ -1,3 +1,5 @@
+import os
+
 from stages.stage import SCHEMAS_DIR, Stage
 
 SYSTEM_PROMPT = (
@@ -45,7 +47,7 @@ Here are example dialogs written for similar situations. Use them only as a refe
 
 class Dialog(Stage):
     name = "dialog-writer"
-    model = "qwen3:4b"
+    model = os.getenv("DIALOG_MODEL", "qwen3:4b")
     system_prompt = SYSTEM_PROMPT
     user_prompt = USER_PROMPT
     filename = "dialog.json"

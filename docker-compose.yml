@@ -4,7 +4,7 @@ services:
     container_name: rpg-mongo
     restart: unless-stopped
     ports:
-      - "127.0.0.1:27017:27017"   # only reachable from this machine
+      - "127.0.0.1:27017:27017"
     volumes:
       - mongo_data:/data/db
       - mongo_mongot:/data/mongot   # the vector search index data
@@ -14,7 +14,7 @@ services:
     container_name: rpg-ollama
     restart: unless-stopped
     ports:
-      - "127.0.0.1:${OLLAMA_PORT:-11434}:11434"   # only reachable from this machine
+      - "127.0.0.1:${OLLAMA_PORT:-11434}:11434"
     volumes:
       - ollama_data:/root/.ollama                 # downloaded models live here
     healthcheck:
@@ -32,8 +32,19 @@ services:
     restart: "no"
     environment:
       OLLAMA_HOST: ollama:11434
-      PULL_MODELS: ${PULL_MODELS:-qwen3:4b nomic-embed-text}
-    entrypoint: ["/bin/sh", "-c", "for m in $$PULL_MODELS; do echo \"== $$m\"; ollama pull \"$$m\" || exit 1; done"]
+      WORLD_MODEL: ${WORLD_MODEL:-qwen3:4b}
+      CHARACTERS_MODEL: ${CHARACTERS_MODEL:-qwen3:4b}
+      CONFLICT_MODEL: ${CONFLICT_MODEL:-qwen3:4b}
+      DIALOG_MODEL: ${DIALOG_MODEL:-qwen3:4b}
+      EMBED_MODEL: ${EMBED_MODEL:-nomic-embed-text}
+    entrypoint:
+      - /bin/sh
+      - -c
+      - |
+        for m in $$(printf '%s\n' "$$WORLD_MODEL" "$$CHARACTERS_MODEL" "$$CONFLICT_MODEL" "$$DIALOG_MODEL" "$$EMBED_MODEL" | sort -u); do
+          echo "== $$m"
+          ollama pull "$$m" || exit 1
+        done
 
 volumes:
   mongo_data:
