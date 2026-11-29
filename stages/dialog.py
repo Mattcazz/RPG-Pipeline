@@ -53,7 +53,7 @@ class Dialog(Stage):
     user_prompt = USER_PROMPT
     filename = "dialog.json"
     schema_path = SCHEMAS_DIR / "dialog.schema.json"
-    params = {"reasoning_effort": "none", "temperature": 0.7}
+    params = {"temperature": 0.7}
 
     def __init__(self, *args, retriever, **kwargs):
         super().__init__(*args, **kwargs)
