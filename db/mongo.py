@@ -1,7 +1,6 @@
-"""MongoDB access for the dialog RAG: connection and collection setup."""
+"""MongoDB backend: collection setup and the MongoStore class."""
 import os
 import time
-from functools import lru_cache
 
 from dotenv import load_dotenv
 from pymongo import MongoClient
@@ -93,18 +92,42 @@ def _ensure_vector_index(db):
     raise RuntimeError(f"vector search index '{VECTOR_INDEX}' is not ready after 60 seconds")
 
 
-@lru_cache
-def get_db():
-    """Connect to MongoDB (once per process) and make sure the collections exist."""
-    client = MongoClient(MONGO_URI, serverSelectionTimeoutMS=5000)
-    db = client[MONGO_DB]
-    ensure_schema(db)
-    return db
+class MongoStore:
+    """VectorStore backed by MongoDB (Atlas Local image, $vectorSearch). Connects on first use."""
 
+    def __init__(self, uri=MONGO_URI, name=MONGO_DB):
+        self.uri = uri
+        self.name = name
+        self._db = None
 
-def inputs():
-    return get_db()["inputs"]
+    @property
+    def db(self):
+        if self._db is None:
+            db = MongoClient(self.uri, serverSelectionTimeoutMS=5000)[self.name]
+            ensure_schema(db)
+            self._db = db
+        return self._db
 
+    def add(self, collection, docs):
+        for doc in docs:
+            self.db[collection].replace_one({"_id": doc["_id"]}, doc, upsert=True)
 
-def dialogs():
-    return get_db()["dialogs"]
+    def search(self, collection, vector, k, where=None):
+        pipeline = [
+            {
+                "$vectorSearch": {
+                    "index": VECTOR_INDEX,
+                    "path": "embedding",
+                    "queryVector": vector,
+                    "numCandidates": 50,
+                    "limit": k,
+                    "filter": where or {},
+                }
+            },
+            {"$addFields": {"score": {"$meta": "vectorSearchScore"}}},
+            {"$project": {"embedding": 0}},
+        ]
+        return list(self.db[collection].aggregate(pipeline))
+
+    def find(self, collection, **match):
+        return list(self.db[collection].find(match))

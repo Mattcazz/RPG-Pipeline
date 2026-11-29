@@ -23,7 +23,7 @@ idea ─▶ world ─▶ characters ─▶ conflict ─▶ dialog
    - The models in `PULL_MODELS` (`.env`, default `qwen3:4b nomic-embed-text`) are downloaded on start. Add a model there if a stage starts using one. Models already downloaded are not fetched again.
    - Ollama in Docker runs on the CPU, so `qwen3:4b` is slower than on a GPU.
    - If you already run Ollama on your machine, start only MongoDB with `docker compose up -d mongo`. Or keep both and set `OLLAMA_PORT` (and `OLLAMA_URL`) in `.env` to avoid the port clash.
-   - The MongoDB collections (`inputs`, `dialogs`) are created by the Python code, not by Docker: `rag/db.py` has `ensure_schema()`, which runs on the first connection and is safe to repeat. Changing the schema there needs no data wipe.
+   - The MongoDB collections (`inputs`, `dialogs`) are created by the Python code, not by Docker: `db/mongo.py` has `ensure_schema()`, which runs on the first connection and is safe to repeat. Changing the schema there needs no data wipe.
 
 ## Running
 

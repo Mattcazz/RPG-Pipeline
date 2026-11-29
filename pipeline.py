@@ -4,6 +4,8 @@ import os
 import uuid
 from pathlib import Path
 
+from db.mongo import MongoStore
+from retrievers.dialog.retriever import DialogExamples
 from stages.characters import Characters
 from stages.conflict import Conflict
 from stages.dialog import Dialog
@@ -94,7 +96,16 @@ def run(args, run_id):
         return getattr(args, f"llm_model_{name}")
 
     metadata = {"live_stages": ",".join(args.live), "idea": args.idea}
-    stages = {name: cls(out_dir, run_id, metadata, model=model_for(args, name)) for name, cls in STAGES.items()}
+    # The retriever reads from the store, and the dialog stage gets the retriever.
+    store = MongoStore()
+    dialog_retriever = DialogExamples(store, k=2)
+
+    stages = {
+        "world": World(out_dir, run_id, metadata, model=model_for(args, "world")),
+        "characters": Characters(out_dir, run_id, metadata, model=model_for(args, "characters")),
+        "conflict": Conflict(out_dir, run_id, metadata, model=model_for(args, "conflict")),
+        "dialog": Dialog(out_dir, run_id, metadata, model=model_for(args, "dialog"), retriever=dialog_retriever),
+    }
 
     def get(name, **inputs):
         stage = stages[name]
