@@ -18,15 +18,15 @@ class Stage:
     """
 
     name: str
-    model: str  # Ollama model; each stage reads it from its own .env variable
+    model: str
     system_prompt: str
     user_prompt: str
-    filename: str  # artifact name, used in the run folder and in the baseline folder
-    schema_path: Path  # JSON schema that constrains the model output
+    filename: str
+    schema_path: Path
     params: dict = {}
 
     def __init__(self, out_dir, run_id, metadata=None):
-        self.out_dir = Path(out_dir)  # folder of this run, e.g. output/<run_id>/
+        self.out_dir = Path(out_dir)
         self.run_id = run_id
         self.extra_metadata = metadata or {}
 
@@ -63,6 +63,6 @@ class Stage:
         if not path.is_file():
             raise FileNotFoundError(f"Missing baseline for stage '{self.name}': {path}")
         text = path.read_text(encoding="utf-8")
-        json.loads(text)  # fail early if the baseline is not valid JSON
+        json.loads(text)
         self._save(text)
         return text

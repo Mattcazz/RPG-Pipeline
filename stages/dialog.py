@@ -56,7 +56,7 @@ class Dialog(Stage):
 
     def __init__(self, *args, retriever, **kwargs):
         super().__init__(*args, **kwargs)
-        self.retriever = retriever  # builds the examples block, see retrievers/base.py
+        self.retriever = retriever
 
     def build_prompt(self, **inputs):
         examples = EXAMPLES_INTRO + self.retriever(**inputs)

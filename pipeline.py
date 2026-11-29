@@ -69,7 +69,7 @@ def run(args, run_id):
     )
 
     metadata = {"live_stages": ",".join(args.live), "idea": args.idea}
-    # The retriever reads from the store, and the dialog stage gets the retriever.
+
     store = MongoStore()
     dialog_retriever = DialogExamples(store, k=2)
 
