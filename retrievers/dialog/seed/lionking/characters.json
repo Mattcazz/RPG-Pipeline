@@ -1,0 +1,61 @@
+{
+  "characters": [
+    {
+      "name": "Simba",
+      "desc": "A young lion who is the rightful heir to the throne but has run away from his past.",
+      "gender": "male",
+      "age": 3,
+      "personality": "A guilty, carefree and uncertain young lion who avoids responsibility because he fears he caused a tragedy.",
+      "voice": {
+        "tone": "guarded and uneasy",
+        "speech_style": "Short, defensive sentences that change the subject whenever the past comes up."
+      },
+      "specie": "lion",
+      "class": "prince",
+      "traits": [
+        "guilt-ridden",
+        "brave",
+        "carefree",
+        "conflicted"
+      ]
+    },
+    {
+      "name": "Nala",
+      "desc": "Simba's childhood friend, who left her failing homeland to find help.",
+      "gender": "female",
+      "age": 3,
+      "personality": "A strong, determined and honest lioness who tells the truth even when it hurts.",
+      "voice": {
+        "tone": "urgent and firm",
+        "speech_style": "Straightforward and persuasive, appealing to duty and memory."
+      },
+      "specie": "lion",
+      "class": "lioness hunter",
+      "traits": [
+        "determined",
+        "honest",
+        "strong",
+        "caring"
+      ]
+    },
+    {
+      "name": "Scar",
+      "desc": "Simba's uncle, who seized the throne and lets the land fall into ruin.",
+      "gender": "male",
+      "age": 10,
+      "personality": "A bitter, scheming and theatrical ruler who hides cruelty behind charm.",
+      "voice": {
+        "tone": "smooth and sinister",
+        "speech_style": "Silky, sarcastic and dramatic, with veiled threats in every compliment."
+      },
+      "specie": "lion",
+      "class": "usurper king",
+      "traits": [
+        "scheming",
+        "bitter",
+        "theatrical",
+        "cruel"
+      ]
+    }
+  ]
+}

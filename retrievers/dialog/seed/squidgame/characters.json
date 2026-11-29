@@ -1,0 +1,61 @@
+{
+  "characters": [
+    {
+      "name": "Seong Gi-hun",
+      "desc": "A divorced man buried in debt who joins a deadly game for the chance to win a huge cash prize.",
+      "gender": "male",
+      "age": 47,
+      "personality": "A warm, impulsive and trusting man who cares about others even when he is in danger.",
+      "voice": {
+        "tone": "friendly and anxious",
+        "speech_style": "Talkative and emotional, quick to joke when scared."
+      },
+      "specie": "human",
+      "class": "player",
+      "traits": [
+        "kind",
+        "impulsive",
+        "trusting",
+        "desperate"
+      ]
+    },
+    {
+      "name": "Cho Sang-woo",
+      "desc": "A former star student and Gi-hun's childhood friend, who is also in desperate financial trouble.",
+      "gender": "male",
+      "age": 47,
+      "personality": "A sharp, calculating and proud man who hides shame beneath a strategic mind.",
+      "voice": {
+        "tone": "calm and measured",
+        "speech_style": "Logical and clipped, speaking in plans, odds and advantages."
+      },
+      "specie": "human",
+      "class": "player",
+      "traits": [
+        "strategic",
+        "proud",
+        "ambitious",
+        "ruthless"
+      ]
+    },
+    {
+      "name": "Kang Sae-byeok",
+      "desc": "A guarded young woman who joins the game to rescue her family from hardship.",
+      "gender": "female",
+      "age": 24,
+      "personality": "A quiet, tough and distrustful survivor who does not make friends easily but is fiercely loyal once she does.",
+      "voice": {
+        "tone": "flat and wary",
+        "speech_style": "Short, blunt answers with almost no small talk."
+      },
+      "specie": "human",
+      "class": "player",
+      "traits": [
+        "guarded",
+        "resourceful",
+        "tough",
+        "loyal"
+      ]
+    }
+  ]
+}

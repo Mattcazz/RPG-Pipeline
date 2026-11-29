@@ -1,0 +1,16 @@
+{
+  "conflict": "While walking to the lord's kingdom to reclaim his swamp, Shrek keeps telling Donkey to stop talking and go away. Donkey ignores every hint, refuses to be left behind, and slowly chips away at Shrek's wall of grumpiness.",
+  "conflict_genre": [
+    "comedy",
+    "drama"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Shrek",
+        "Donkey"
+      ],
+      "description": "Odd-couple travelers; Shrek wants to be alone while Donkey is determined to be his friend."
+    }
+  ]
+}

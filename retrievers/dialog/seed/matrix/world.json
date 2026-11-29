@@ -1,0 +1,30 @@
+{
+  "narrative": "In the future, intelligent machines have enslaved humanity inside a perfect computer simulation, using people as an energy source while their minds live an ordinary life. A small group of freed humans fights in secret to wake others up and end the machines' rule.",
+  "genre": "science_fiction",
+  "tone": "dark",
+  "rules": [
+    "Most humans live inside a simulation and do not know their reality is fake.",
+    "Inside the simulation, those who know the truth can bend the rules, but they are hunted by agents.",
+    "Real humans live in secret in underground cities and fly rebel ships to avoid machine patrols."
+  ],
+  "species": [
+    "human",
+    "machine"
+  ],
+  "classes": [
+    "rebel",
+    "agent",
+    "simulated citizen",
+    "machine"
+  ],
+  "places": [
+    {
+      "name": "The simulated city",
+      "desc": "A realistic digital city that looks normal but is actually a computer-generated world."
+    },
+    {
+      "name": "Rebel ship",
+      "desc": "A worn-out hovercraft where the freed humans plan their missions and train."
+    }
+  ]
+}

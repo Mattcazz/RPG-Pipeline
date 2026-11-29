@@ -1,0 +1,30 @@
+{
+  "conflict": "Walter returns home late after another secret night with Jesse and gives his wife a weak excuse. Skyler starts to put the lies together, Jesse is worried that Walter's pride will get them both killed, and Walter must decide how much of the truth to protect and how much to hide.",
+  "conflict_genre": [
+    "drama",
+    "action"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Walter White",
+        "Jesse Pinkman"
+      ],
+      "description": "Teacher and former student turned partners; they depend on each other but clash over pride and risk."
+    },
+    {
+      "characters": [
+        "Walter White",
+        "Skyler White"
+      ],
+      "description": "Husband and wife; she senses the lies while he insists everything he does is for the family."
+    },
+    {
+      "characters": [
+        "Jesse Pinkman",
+        "Skyler White"
+      ],
+      "description": "Two people orbiting Walter; Skyler distrusts Jesse as a bad influence, while Jesse sees she knows more than she says."
+    }
+  ]
+}

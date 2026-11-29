@@ -1,0 +1,29 @@
+{
+  "narrative": "On a remote tropical island, scientists have recreated living dinosaurs using ancient DNA and built a theme park to show them off. When the security systems fail and the animals break free, visitors and experts must survive among predators that should have stayed extinct.",
+  "genre": "science_fiction",
+  "tone": "dark",
+  "rules": [
+    "Dinosaurs are bred in a lab and contained by fences, cameras and automated systems.",
+    "Park systems depend entirely on electricity; if the power fails, so does the containment.",
+    "Nature finds a way around every control scientists put in place."
+  ],
+  "species": [
+    "human",
+    "dinosaur"
+  ],
+  "classes": [
+    "scientist",
+    "park staff",
+    "visitor"
+  ],
+  "places": [
+    {
+      "name": "Visitor center",
+      "desc": "The main building of the park, filled with labs, control rooms and displays."
+    },
+    {
+      "name": "Jungle trail",
+      "desc": "A dense, wet path through the island where predators hunt in the shadows."
+    }
+  ]
+}

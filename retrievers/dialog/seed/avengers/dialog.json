@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Steve Rogers",
+      "text": "Everyone, listen. We need a careful plan. We have limited information and the enemy is unpredictable."
+    },
+    {
+      "speaker": "Tony Stark",
+      "text": "Careful plans are great, Cap, until the clock runs out. I have a faster way: a new weapon I can build in a few hours."
+    },
+    {
+      "speaker": "Steve Rogers",
+      "text": "Untested technology is a risk we can't afford, Tony. If it fails, the entire team could be in danger."
+    },
+    {
+      "speaker": "Tony Stark",
+      "text": "And if we wait, the threat gets stronger. Sometimes you have to take a risk, Steve. That's how we win."
+    },
+    {
+      "speaker": "Steve Rogers",
+      "text": "That's how we lose, too. A leader doesn't gamble with other people's lives."
+    },
+    {
+      "speaker": "Tony Stark",
+      "text": "I'm not gambling. I'm calculating. There's a difference, even if you don't like it."
+    },
+    {
+      "speaker": "Steve Rogers",
+      "text": "The difference is that I'm asking you to trust the team, not just your suit."
+    },
+    {
+      "speaker": "Tony Stark",
+      "text": "I do trust the team. I just trust my suit a little more. Don't take it personally."
+    },
+    {
+      "speaker": "Steve Rogers",
+      "text": "Fine. Show me the plan, and I'll tell you where I think it can break."
+    },
+    {
+      "speaker": "Tony Stark",
+      "text": "Perfect. Prepare to be amazed, and a little bit annoyed that I'm right."
+    }
+  ]
+}

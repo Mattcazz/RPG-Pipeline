@@ -1,0 +1,61 @@
+{
+  "characters": [
+    {
+      "name": "Jack Sparrow",
+      "desc": "An eccentric pirate captain who survives through luck, bluffing and a flexible sense of loyalty.",
+      "gender": "male",
+      "age": 35,
+      "personality": "A tricky, charming and unpredictable pirate who prefers an escape plan to a fight.",
+      "voice": {
+        "tone": "playful and slurred",
+        "speech_style": "Rambling, theatrical and full of roundabout phrases that somehow always end with a plan."
+      },
+      "specie": "human",
+      "class": "pirate captain",
+      "traits": [
+        "cunning",
+        "charming",
+        "unpredictable",
+        "lucky"
+      ]
+    },
+    {
+      "name": "Elizabeth Swann",
+      "desc": "A governor's daughter with a secret love of adventure and a talent for fencing.",
+      "gender": "female",
+      "age": 20,
+      "personality": "A brave, quick-witted and strong-willed young woman who refuses to be rescued when she can fight back.",
+      "voice": {
+        "tone": "firm and confident",
+        "speech_style": "Clear and determined, polite until she is crossed."
+      },
+      "specie": "human",
+      "class": "governor's daughter",
+      "traits": [
+        "brave",
+        "resourceful",
+        "stubborn",
+        "adventurous"
+      ]
+    },
+    {
+      "name": "Will Turner",
+      "desc": "A young blacksmith with great skill with a sword and a strict sense of honor.",
+      "gender": "male",
+      "age": 22,
+      "personality": "A loyal, honorable and earnest young man who follows rules and values doing the right thing.",
+      "voice": {
+        "tone": "earnest and tense",
+        "speech_style": "Direct and proper, with little patience for tricks."
+      },
+      "specie": "human",
+      "class": "blacksmith",
+      "traits": [
+        "honorable",
+        "loyal",
+        "skilled",
+        "earnest"
+      ]
+    }
+  ]
+}

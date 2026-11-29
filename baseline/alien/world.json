@@ -1,0 +1,31 @@
+{
+  "narrative": "In the distant future, a commercial towing ship drifts through deep space carrying a sleeping crew and a heavy cargo. When the ship is woken early to investigate a mysterious signal, the crew finds itself far from help, with nobody to hear them and a corporation that cares more about profit than people.",
+  "genre": "science_fiction",
+  "tone": "dark",
+  "rules": [
+    "The ship is light-years away from any help, and no one can hear a call for rescue.",
+    "Ship protocol requires any crew member returning from a dangerous mission to stay in quarantine before re-entering the ship.",
+    "The company that owns the ship has secret priorities that override the safety of the crew."
+  ],
+  "species": [
+    "human",
+    "android",
+    "alien creature"
+  ],
+  "classes": [
+    "captain",
+    "warrant officer",
+    "science officer",
+    "crew member"
+  ],
+  "places": [
+    {
+      "name": "Cargo ship",
+      "desc": "A dim, cramped industrial spaceship with narrow corridors and humming machinery."
+    },
+    {
+      "name": "Airlock",
+      "desc": "A sealed chamber between the ship and the outside, which separates safety from danger."
+    }
+  ]
+}

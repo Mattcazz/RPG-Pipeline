@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Michael Scott",
+      "text": "People! Conference room, now! This is a mandatory team-building meeting, and I expect one hundred percent enthusiasm."
+    },
+    {
+      "speaker": "Dwight Schrute",
+      "text": "Attendance is compulsory, and enthusiasm will be measured. Anyone who fails will be reported to me, and then to Michael."
+    },
+    {
+      "speaker": "Jim Halpert",
+      "text": "Is enthusiasm measured on a scale of one to ten? Because I'd like to know exactly how excited I need to look."
+    },
+    {
+      "speaker": "Michael Scott",
+      "text": "Great question, Jim. The scale is simple: ten is how much I love all of you, and everyone should be near that."
+    },
+    {
+      "speaker": "Dwight Schrute",
+      "text": "I am already at eleven. I have been at eleven since seven this morning, and I have documented it."
+    },
+    {
+      "speaker": "Jim Halpert",
+      "text": "Quick note, Dwight: I heard the meeting rules changed. Everyone now has to answer questions while standing on one foot."
+    },
+    {
+      "speaker": "Dwight Schrute",
+      "text": "That is not in the rules, but I will accept it as a challenge. Everyone, stand on one foot. Now."
+    },
+    {
+      "speaker": "Michael Scott",
+      "text": "Dwight, what are you doing? This isn't a stork meeting. Why is everyone standing like that?"
+    },
+    {
+      "speaker": "Jim Halpert",
+      "text": "I have no idea, Michael. Dwight told us it was a rule. I'm just trying to follow policy."
+    },
+    {
+      "speaker": "Dwight Schrute",
+      "text": "Michael, this is a serious team-building strategy. Ignore Jim. He is trying to distract us from the true purpose of this meeting."
+    }
+  ]
+}

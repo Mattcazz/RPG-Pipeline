@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Chandler Bing",
+      "text": "Ross, you've been staring at your coffee for ten minutes. Either it's incredibly interesting, or you're about to say something."
+    },
+    {
+      "speaker": "Ross Geller",
+      "text": "I'm planning. I have something to tell Rachel, and I've organized it carefully, with an introduction and three key points."
+    },
+    {
+      "speaker": "Rachel Green",
+      "text": "Hey, guys! Sorry I'm late. I have a date tonight, so I'm running on coffee and nerves."
+    },
+    {
+      "speaker": "Ross Geller",
+      "text": "A date. That's great. That's really, really great. With an actual person?"
+    },
+    {
+      "speaker": "Rachel Green",
+      "text": "No, with a lamp, Ross. Of course a person! Anyway, what were you going to tell me?"
+    },
+    {
+      "speaker": "Ross Geller",
+      "text": "Me? Nothing. I was only going to say that some dinosaurs had feathers, which is very interesting, and nothing else."
+    },
+    {
+      "speaker": "Chandler Bing",
+      "text": "Wow. Smoothest confession in history. Truly a textbook example of courage."
+    },
+    {
+      "speaker": "Rachel Green",
+      "text": "I don't know what you two are talking about, but I love dinosaurs and I'm leaving now to find a dress."
+    },
+    {
+      "speaker": "Ross Geller",
+      "text": "Right. Dress. Date. Good for you. I'll just sit here on this orange couch, alone, with my feathers."
+    },
+    {
+      "speaker": "Chandler Bing",
+      "text": "Don't worry, buddy. I'll be here to make it weirder."
+    }
+  ]
+}

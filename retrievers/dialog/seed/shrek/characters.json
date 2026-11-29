@@ -1,0 +1,42 @@
+{
+  "characters": [
+    {
+      "name": "Shrek",
+      "desc": "A grumpy ogre who just wants to be left alone in his swamp.",
+      "gender": "male",
+      "age": 30,
+      "personality": "A gruff, lonely and secretly soft-hearted ogre who pushes people away to avoid being hurt.",
+      "voice": {
+        "tone": "grumbling and annoyed",
+        "speech_style": "Short, blunt and sarcastic, with growls when someone gets too close."
+      },
+      "specie": "ogre",
+      "class": "swamp dweller",
+      "traits": [
+        "grumpy",
+        "lonely",
+        "protective",
+        "secretly kind"
+      ]
+    },
+    {
+      "name": "Donkey",
+      "desc": "A talkative donkey who latches onto Shrek and refuses to let go of their new friendship.",
+      "gender": "male",
+      "age": 8,
+      "personality": "A hyper, chatty and endlessly loyal friend who fills every silence with words.",
+      "voice": {
+        "tone": "excited and fast",
+        "speech_style": "Rapid-fire chatter, jokes and constant questions that never wait for an answer."
+      },
+      "specie": "donkey",
+      "class": "traveler",
+      "traits": [
+        "talkative",
+        "loyal",
+        "funny",
+        "optimistic"
+      ]
+    }
+  ]
+}

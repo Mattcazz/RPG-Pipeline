@@ -1,0 +1,30 @@
+{
+  "conflict": "A crew member is carried back to the ship in a strange, unresponsive state after investigating a mysterious signal. Ripley insists that quarantine rules be followed and refuses to open the airlock, Dallas wants to save a crew member and is torn between rules and compassion, and Ash quietly pushes for letting everyone inside.",
+  "conflict_genre": [
+    "horror",
+    "drama"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Ellen Ripley",
+        "Dallas"
+      ],
+      "description": "Warrant officer and captain; Ripley holds the line on safety rules while Dallas struggles between duty and compassion."
+    },
+    {
+      "characters": [
+        "Ellen Ripley",
+        "Ash"
+      ],
+      "description": "Uneasy colleagues; Ripley senses something is wrong with Ash's calm and distrusts his motives."
+    },
+    {
+      "characters": [
+        "Dallas",
+        "Ash"
+      ],
+      "description": "Captain and science officer; Dallas relies on Ash's expertise without realizing Ash has his own agenda."
+    }
+  ]
+}

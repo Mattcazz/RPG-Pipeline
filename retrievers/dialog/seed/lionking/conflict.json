@@ -1,0 +1,29 @@
+{
+  "conflict": "Nala finds Simba living in exile and begs him to return to the Pride Lands, where Scar's rule has caused famine. Simba refuses out of guilt and fear, Nala argues that his home needs him, and Scar, far away, grows more tyrannical with each passing day.",
+  "conflict_genre": [
+    "drama"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Simba",
+        "Nala"
+      ],
+      "description": "Childhood friends; Nala urges Simba to return while he runs from his guilt."
+    },
+    {
+      "characters": [
+        "Simba",
+        "Scar"
+      ],
+      "description": "Nephew and uncle; Scar manipulated Simba's guilt to seize power and still fears his return."
+    },
+    {
+      "characters": [
+        "Nala",
+        "Scar"
+      ],
+      "description": "Lioness and tyrant; Nala refuses to submit to Scar and risks everything to find Simba."
+    }
+  ]
+}

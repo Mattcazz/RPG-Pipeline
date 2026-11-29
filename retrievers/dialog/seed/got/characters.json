@@ -1,0 +1,42 @@
+{
+  "characters": [
+    {
+      "name": "Tyrion Lannister",
+      "desc": "A clever, sharp-tongued noble from a powerful family who is underestimated by almost everyone.",
+      "gender": "male",
+      "age": 33,
+      "personality": "A witty, cynical and surprisingly compassionate strategist who survives on his intelligence and a glass of wine.",
+      "voice": {
+        "tone": "dry and amused",
+        "speech_style": "Sarcastic, eloquent and full of clever remarks that hide real insight."
+      },
+      "specie": "human",
+      "class": "noble advisor",
+      "traits": [
+        "witty",
+        "strategic",
+        "cynical",
+        "compassionate"
+      ]
+    },
+    {
+      "name": "Cersei Lannister",
+      "desc": "The queen of the realm, who will do anything to protect her children and her grip on the throne.",
+      "gender": "female",
+      "age": 36,
+      "personality": "A proud, ruthless and paranoid ruler who trusts no one outside her family and sees enemies everywhere.",
+      "voice": {
+        "tone": "icy and commanding",
+        "speech_style": "Formal and cutting, with threats delivered as polite observations."
+      },
+      "specie": "human",
+      "class": "queen",
+      "traits": [
+        "ruthless",
+        "proud",
+        "paranoid",
+        "protective"
+      ]
+    }
+  ]
+}

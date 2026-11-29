@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Jesse Pinkman",
+      "text": "Yo, Mr. White, we're at your place. You should go in before your wife starts thinking you've been abducted or something."
+    },
+    {
+      "speaker": "Walter White",
+      "text": "Keep your voice down, Jesse. I have a story ready, and I need everyone to stay calm."
+    },
+    {
+      "speaker": "Skyler White",
+      "text": "Walter. It's almost midnight. Where were you? And why is he here?"
+    },
+    {
+      "speaker": "Walter White",
+      "text": "I was helping Jesse with a... school project. He needed supervision, and he can be disorganized."
+    },
+    {
+      "speaker": "Skyler White",
+      "text": "A school project at midnight in the middle of the desert? He's not even a student anymore."
+    },
+    {
+      "speaker": "Jesse Pinkman",
+      "text": "Hey, I'm right here. And uh, yeah, it was a very... educational night. For both of us."
+    },
+    {
+      "speaker": "Walter White",
+      "text": "Skyler, please. I'm tired. Everything I do is for this family, and I'd appreciate a little trust."
+    },
+    {
+      "speaker": "Skyler White",
+      "text": "Trust has to be earned, Walter. Every time you explain something, the story gets a little worse."
+    },
+    {
+      "speaker": "Jesse Pinkman",
+      "text": "Mr. White, maybe we should tell her something. Because this is gonna blow up, and not in a good way."
+    },
+    {
+      "speaker": "Walter White",
+      "text": "Jesse, go home. Skyler, I'll explain everything in the morning. Please just let me handle this."
+    }
+  ]
+}

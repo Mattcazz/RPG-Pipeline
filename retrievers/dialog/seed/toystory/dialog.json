@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Buzz Lightyear",
+      "text": "Greetings, cowboy. I am Buzz Lightyear, space ranger. I will begin repairs to my ship immediately."
+    },
+    {
+      "speaker": "Woody",
+      "text": "Repairs? Buddy, that's a plastic spaceship. And this is a bedroom. You're a toy, just like me."
+    },
+    {
+      "speaker": "Buzz Lightyear",
+      "text": "Negative. I am a Space Ranger on an important mission. My ship has crashed, but I will return to my command."
+    },
+    {
+      "speaker": "Woody",
+      "text": "Listen, everyone in this room has been loyal to Andy for years. And now you come along and everyone only talks about you."
+    },
+    {
+      "speaker": "Buzz Lightyear",
+      "text": "I am sorry if I have caused a disturbance. It is not my intention to replace anyone, cowboy."
+    },
+    {
+      "speaker": "Woody",
+      "text": "You already did! Andy plays with you all day, and I'm stuck at the bottom of the toy box."
+    },
+    {
+      "speaker": "Buzz Lightyear",
+      "text": "Then perhaps we should combine our skills. Together, we could protect this entire room."
+    },
+    {
+      "speaker": "Woody",
+      "text": "Protect the room? Buzz, you can't even see you're a toy. Stop pretending to fly and look at your arm. It says 'Made in Taiwan'."
+    },
+    {
+      "speaker": "Buzz Lightyear",
+      "text": "That is false. I am a real Space Ranger, and I will prove it by flying."
+    },
+    {
+      "speaker": "Woody",
+      "text": "Fine. Go ahead. But when you fall, don't say I didn't warn you."
+    }
+  ]
+}

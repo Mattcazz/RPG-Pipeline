@@ -1,0 +1,28 @@
+{
+  "narrative": "A small paper company branch in a quiet Pennsylvania city is run by a well-meaning but clueless manager. Employees face boredom, petty rivalries and endless meetings, and a camera crew follows them as they try to get through the workday.",
+  "genre": "real",
+  "tone": "happy",
+  "rules": [
+    "The manager's meetings are mandatory, even when no one understands their purpose.",
+    "Office pranks are a daily ritual and nobody is safe from them.",
+    "Employees often speak to a documentary camera to share what they really think."
+  ],
+  "species": [
+    "human"
+  ],
+  "classes": [
+    "manager",
+    "salesperson",
+    "office worker"
+  ],
+  "places": [
+    {
+      "name": "Office floor",
+      "desc": "An open-plan room with gray desks where most of the pranks and gossip happen."
+    },
+    {
+      "name": "Conference room",
+      "desc": "A cramped meeting room where the manager holds mandatory and usually pointless meetings."
+    }
+  ]
+}

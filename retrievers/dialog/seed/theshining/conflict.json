@@ -1,0 +1,30 @@
+{
+  "conflict": "Trapped by the snow, Jack becomes more irritable and distant as he tries to write, while Danny sees terrifying visions in the hallway. Wendy senses that something is wrong with the hotel and her husband, and must decide whether to trust Jack or protect her son from him.",
+  "conflict_genre": [
+    "horror",
+    "drama"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Jack Torrance",
+        "Wendy Torrance"
+      ],
+      "description": "Husband and wife; Wendy tries to keep her family together as Jack grows more unstable."
+    },
+    {
+      "characters": [
+        "Jack Torrance",
+        "Danny Torrance"
+      ],
+      "description": "Father and son; Jack loves Danny but the hotel turns him into a threat."
+    },
+    {
+      "characters": [
+        "Wendy Torrance",
+        "Danny Torrance"
+      ],
+      "description": "Mother and son; Wendy tries to shield Danny from fear and danger."
+    }
+  ]
+}

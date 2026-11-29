@@ -1,0 +1,15 @@
+{
+  "conflict": "In the royal castle, the queen summons her brother to the throne room after rumors that he is plotting with her enemies. Tyrion tries to talk his way out of danger using wit and diplomacy, while Cersei listens for any slip that will let her punish him.",
+  "conflict_genre": [
+    "drama"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Tyrion Lannister",
+        "Cersei Lannister"
+      ],
+      "description": "Siblings who despise each other; Cersei sees Tyrion as a threat to the family while Tyrion uses humor to hide his hurt."
+    }
+  ]
+}

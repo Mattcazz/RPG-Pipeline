@@ -1,0 +1,42 @@
+{
+  "characters": [
+    {
+      "name": "Tony Stark",
+      "desc": "A genius billionaire who builds a powered armor suit and fights as a hero in it.",
+      "gender": "male",
+      "age": 45,
+      "personality": "A brilliant, arrogant and quick-witted inventor who hides insecurity behind jokes.",
+      "voice": {
+        "tone": "cocky and sarcastic",
+        "speech_style": "Fast, witty and always joking, even when he is serious inside."
+      },
+      "specie": "human",
+      "class": "inventor hero",
+      "traits": [
+        "genius",
+        "arrogant",
+        "witty",
+        "protective"
+      ]
+    },
+    {
+      "name": "Steve Rogers",
+      "desc": "A soldier from another era who became a super-soldier and a symbol of selfless duty.",
+      "gender": "male",
+      "age": 32,
+      "personality": "A principled, disciplined and humble leader who believes in doing what is right, not what is easy.",
+      "voice": {
+        "tone": "steady and sincere",
+        "speech_style": "Polite, direct and formal, with an old-fashioned sense of duty."
+      },
+      "specie": "human",
+      "class": "super-soldier",
+      "traits": [
+        "principled",
+        "disciplined",
+        "humble",
+        "brave"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Regina George",
+      "text": "Hey, Cady. You're new, so I'll be nice: you can sit with us at lunch. Don't make it weird."
+    },
+    {
+      "speaker": "Cady Heron",
+      "text": "Really? Thank you! I don't know anyone here yet, so that means a lot."
+    },
+    {
+      "speaker": "Regina George",
+      "text": "Of course it does. Just remember, this table has rules. We don't wear certain things, and we definitely don't talk to just anyone."
+    },
+    {
+      "speaker": "Janis Ian",
+      "text": "Cady, can I borrow you for a second? I need to ask you something, and it can't wait until after your first day of being popular."
+    },
+    {
+      "speaker": "Cady Heron",
+      "text": "Janis, I... I'm sitting with Regina now. I thought you'd be happy I made a friend."
+    },
+    {
+      "speaker": "Janis Ian",
+      "text": "I am thrilled. Seriously. That's why I want you to listen and tell me everything she says. Every little thing."
+    },
+    {
+      "speaker": "Regina George",
+      "text": "What are you two whispering about? If it's about me, at least be creative."
+    },
+    {
+      "speaker": "Cady Heron",
+      "text": "Nothing! Janis was just, um, telling me about the art room. Which is... very artistic."
+    },
+    {
+      "speaker": "Janis Ian",
+      "text": "Exactly. Very artistic. Enjoy your lunch, Cady. And remember what we talked about."
+    },
+    {
+      "speaker": "Regina George",
+      "text": "Weird. Anyway, Cady, you're coming to my house after school. Wear something pink. I'll check."
+    }
+  ]
+}

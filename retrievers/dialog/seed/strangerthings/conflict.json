@@ -1,0 +1,30 @@
+{
+  "conflict": "Eleven is hiding in Mike's basement while a hunter closes in. Mike wants to keep her hidden from every adult, Hopper begins to suspect something is wrong in town and wants to investigate, and Eleven fears that revealing herself will put everyone in danger.",
+  "conflict_genre": [
+    "horror",
+    "drama"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Eleven",
+        "Mike Wheeler"
+      ],
+      "description": "Close friends; Mike protects Eleven fiercely and she trusts him more than anyone."
+    },
+    {
+      "characters": [
+        "Eleven",
+        "Jim Hopper"
+      ],
+      "description": "Distrustful at first; Hopper slowly becomes a protective father figure to her."
+    },
+    {
+      "characters": [
+        "Mike Wheeler",
+        "Jim Hopper"
+      ],
+      "description": "Kid and cop who disagree; Mike distrusts adults while Hopper needs answers."
+    }
+  ]
+}

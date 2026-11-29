@@ -1,0 +1,30 @@
+{
+  "conflict": "During a park tour, the power fails and the fences stop working. Grant wants to lead the group to safety on foot, Ellie wants to restore power to the park first, and Malcolm insists they should have never trusted the park's systems, while a predator draws closer in the dark.",
+  "conflict_genre": [
+    "action",
+    "horror"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Alan Grant",
+        "Ellie Sattler"
+      ],
+      "description": "Trusted partners; they respect each other's judgment but disagree about whether to run or to fix the problem."
+    },
+    {
+      "characters": [
+        "Alan Grant",
+        "Ian Malcolm"
+      ],
+      "description": "Cautious allies; Grant agrees with Malcolm's warnings but dislikes his dramatic style."
+    },
+    {
+      "characters": [
+        "Ellie Sattler",
+        "Ian Malcolm"
+      ],
+      "description": "Respectful colleagues; Ellie takes Malcolm's warnings seriously while teasing his theatrics."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Shrek",
+      "text": "Donkey, for the last time: stop following me. I'm going to the kingdom alone."
+    },
+    {
+      "speaker": "Donkey",
+      "text": "Alone? Nobody likes being alone! Besides, who else is going to talk to you on this long, boring road?"
+    },
+    {
+      "speaker": "Shrek",
+      "text": "That's the point. I don't want anyone to talk to me. I want silence. Just silence."
+    },
+    {
+      "speaker": "Donkey",
+      "text": "Silence is so awkward, though. Do you ever wonder how a road gets built? Who decides where it turns? I have so many questions."
+    },
+    {
+      "speaker": "Shrek",
+      "text": "I wonder how to make you stop. Do you know how long it's been since I had a quiet day?"
+    },
+    {
+      "speaker": "Donkey",
+      "text": "I'm not leaving. We're friends now. You can growl all you want, but I'm sticking to you like mud."
+    },
+    {
+      "speaker": "Shrek",
+      "text": "We are not friends. I'm an ogre. Ogres don't have friends. People run away from us."
+    },
+    {
+      "speaker": "Donkey",
+      "text": "I'm not people, I'm a donkey! And I'm not running anywhere. Look, I'm still right here, beside you, being cute."
+    },
+    {
+      "speaker": "Shrek",
+      "text": "You're exhausting, you know that? Fine. You can walk with me. But only until we reach the kingdom."
+    },
+    {
+      "speaker": "Donkey",
+      "text": "Deal! And just so you know, that's what real friends say. Grumpy, but true."
+    }
+  ]
+}

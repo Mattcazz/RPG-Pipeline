@@ -1,0 +1,16 @@
+{
+  "conflict": "As the heroes plan their response to a looming threat, Tony wants to use a risky, technology-based approach while Steve insists on a more careful and disciplined plan. Each thinks the other is putting the team in danger, and the clock is ticking.",
+  "conflict_genre": [
+    "action",
+    "comedy"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Tony Stark",
+        "Steve Rogers"
+      ],
+      "description": "Teammates with clashing styles; Tony trusts invention and improvisation while Steve trusts discipline and principle."
+    }
+  ]
+}

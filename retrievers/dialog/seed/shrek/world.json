@@ -1,0 +1,32 @@
+{
+  "narrative": "In a fairy-tale kingdom turned upside-down, storybook creatures are banished from the lands of a vain lord and ogres live in swamps. Heroes are not always handsome and princes are not always kind, and monsters can be better friends than royalty.",
+  "genre": "fantasy",
+  "tone": "happy",
+  "rules": [
+    "Fairy-tale creatures are unwelcome in the kingdom and are banished to the wilds.",
+    "Ogres are feared by villagers, who assume they are dangerous without knowing them.",
+    "True friendship matters more than titles and appearances."
+  ],
+  "species": [
+    "ogre",
+    "donkey",
+    "human",
+    "dragon"
+  ],
+  "classes": [
+    "lord",
+    "knight",
+    "swamp dweller",
+    "fairy-tale creature"
+  ],
+  "places": [
+    {
+      "name": "Shrek's swamp",
+      "desc": "A muddy, quiet swamp where Shrek lives alone and wants to keep it that way."
+    },
+    {
+      "name": "Forest road",
+      "desc": "A winding road between the swamp and the kingdom where the two travelers argue and bond."
+    }
+  ]
+}

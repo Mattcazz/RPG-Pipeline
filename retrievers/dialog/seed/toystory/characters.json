@@ -1,0 +1,42 @@
+{
+  "characters": [
+    {
+      "name": "Woody",
+      "desc": "A loyal cowboy doll who is the favorite toy of his owner and the leader of the toy group.",
+      "gender": "male",
+      "age": 6,
+      "personality": "A confident, protective and slightly jealous leader who struggles when his place is threatened.",
+      "voice": {
+        "tone": "bossy and anxious",
+        "speech_style": "Confident and friendly with sudden defensive outbursts when he feels challenged."
+      },
+      "specie": "toy",
+      "class": "cowboy doll",
+      "traits": [
+        "loyal",
+        "protective",
+        "jealous",
+        "leader"
+      ]
+    },
+    {
+      "name": "Buzz Lightyear",
+      "desc": "A new space ranger toy who believes he is a real hero on a mission.",
+      "gender": "male",
+      "age": 1,
+      "personality": "A heroic, serious and overconfident space ranger who is blissfully unaware that he is a toy.",
+      "voice": {
+        "tone": "heroic and formal",
+        "speech_style": "Stiff, military-style speech full of mission jargon and bold declarations."
+      },
+      "specie": "toy",
+      "class": "space ranger toy",
+      "traits": [
+        "heroic",
+        "confident",
+        "naive",
+        "dutiful"
+      ]
+    }
+  ]
+}

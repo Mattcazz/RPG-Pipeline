@@ -1,0 +1,29 @@
+{
+  "narrative": "In a child's room, toys secretly come to life whenever no human is watching. They have their own friendships, rivalries and rules, and their greatest fear is being replaced, lost or forgotten by the child who owns them.",
+  "genre": "fantasy",
+  "tone": "happy",
+  "rules": [
+    "Toys come to life only when no human is looking, and must freeze if anyone enters.",
+    "The most important goal of a toy is to make its child happy.",
+    "A toy must never be separated from its owner, or it risks becoming lost."
+  ],
+  "species": [
+    "toy",
+    "human"
+  ],
+  "classes": [
+    "leader toy",
+    "newcomer toy",
+    "child owner"
+  ],
+  "places": [
+    {
+      "name": "Andy's bedroom",
+      "desc": "A child's colorful bedroom where the toys live, play and plan their secret lives."
+    },
+    {
+      "name": "Toy box",
+      "desc": "A cozy box where the toys gather to talk and recover after a long day of play."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "characters": [
+    {
+      "name": "Jack Torrance",
+      "desc": "A struggling writer who takes a winter caretaker job at a remote hotel to finish his book.",
+      "gender": "male",
+      "age": 35,
+      "personality": "A frustrated, irritable and proud man whose temper grows worse as the hotel's influence takes hold.",
+      "voice": {
+        "tone": "tense and increasingly menacing",
+        "speech_style": "Starts polite and tired, then becomes sharper and eerily calm."
+      },
+      "specie": "human",
+      "class": "caretaker writer",
+      "traits": [
+        "frustrated",
+        "proud",
+        "irritable",
+        "unstable"
+      ]
+    },
+    {
+      "name": "Wendy Torrance",
+      "desc": "Jack's wife, who wants to keep her family together and increasingly fears her husband's behavior.",
+      "gender": "female",
+      "age": 33,
+      "personality": "A loyal, anxious and resourceful mother who struggles to protect her son from a danger she cannot name.",
+      "voice": {
+        "tone": "worried and trembling",
+        "speech_style": "Soft, hesitant and nervous, with quick breaths when afraid."
+      },
+      "specie": "human",
+      "class": "mother",
+      "traits": [
+        "loyal",
+        "anxious",
+        "resourceful",
+        "protective"
+      ]
+    },
+    {
+      "name": "Danny Torrance",
+      "desc": "Jack's young son, who has a strange ability to sense dark events from the hotel's past.",
+      "gender": "male",
+      "age": 5,
+      "personality": "A quiet, sensitive and observant boy who feels the danger long before anyone else.",
+      "voice": {
+        "tone": "small and scared",
+        "speech_style": "Quiet, short sentences and unsettling visions described in a flat voice."
+      },
+      "specie": "human",
+      "class": "child",
+      "traits": [
+        "sensitive",
+        "psychic",
+        "quiet",
+        "brave"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "conflict": "Cady is invited to sit with the popular girls at lunch and agrees to spy on Regina at Janis's request. As she gets closer to the group, she must keep Regina convinced that she is a true friend while Janis pushes her to dig up something that can bring Regina down.",
+  "conflict_genre": [
+    "comedy",
+    "drama"
+  ],
+  "relationships": [
+    {
+      "characters": [
+        "Cady Heron",
+        "Regina George"
+      ],
+      "description": "Reluctant friends and later rivals; Regina welcomes Cady to her table while testing her loyalty."
+    },
+    {
+      "characters": [
+        "Cady Heron",
+        "Janis Ian"
+      ],
+      "description": "Allies in a plan; Janis guides Cady in her spying and grows uneasy as Cady changes."
+    },
+    {
+      "characters": [
+        "Regina George",
+        "Janis Ian"
+      ],
+      "description": "Former friends turned enemies; Janis wants revenge for being cast out and Regina treats her as a nobody."
+    }
+  ]
+}

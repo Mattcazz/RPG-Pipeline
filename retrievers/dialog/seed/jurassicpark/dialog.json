@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Ellie Sattler",
+      "text": "The power is out, and every fence is dead. The control room might still have a backup. We need to get there and restore the system."
+    },
+    {
+      "speaker": "Alan Grant",
+      "text": "Ellie, we can't wait for the system. We need to get everyone out on foot, and quickly. Something is out there."
+    },
+    {
+      "speaker": "Ian Malcolm",
+      "text": "Do you hear that? That's the sound of every control system failing at once. I warned them. I warned everyone."
+    },
+    {
+      "speaker": "Alan Grant",
+      "text": "Malcolm, this isn't the time for I-told-you-so. We have a few minutes before that thing finds us."
+    },
+    {
+      "speaker": "Ellie Sattler",
+      "text": "If we restore power, the fences come back, and the park is safe again. Walking blind in the jungle is much worse."
+    },
+    {
+      "speaker": "Ian Malcolm",
+      "text": "Nature finds a way around everything we build. Power or no power, the real problem is that we thought we could control this."
+    },
+    {
+      "speaker": "Alan Grant",
+      "text": "I don't care about philosophy, Ian. I care about getting these people to safety before something eats them."
+    },
+    {
+      "speaker": "Ellie Sattler",
+      "text": "Alan, listen. You're right about the danger, but I'm right about the system. We could do both if we split up."
+    },
+    {
+      "speaker": "Alan Grant",
+      "text": "Splitting up in the dark with a predator nearby? No. We stay together and we move now."
+    },
+    {
+      "speaker": "Ian Malcolm",
+      "text": "Whatever you decide, decide fast. I think I just heard footsteps, and they weren't ours."
+    }
+  ]
+}

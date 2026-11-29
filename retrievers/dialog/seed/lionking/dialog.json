@@ -1,0 +1,44 @@
+{
+  "dialogue": [
+    {
+      "speaker": "Nala",
+      "text": "Simba? Is it really you? Everyone thinks you're gone. The Pride Lands need you more than ever."
+    },
+    {
+      "speaker": "Simba",
+      "text": "Nala... I can't go back. I left that place behind, and I'm not what they need."
+    },
+    {
+      "speaker": "Nala",
+      "text": "The land is dying. There is famine, and the pride is suffering under Scar's rule. You're the rightful king."
+    },
+    {
+      "speaker": "Simba",
+      "text": "I don't want to be king. Every time I think about home, I remember what happened, and it was my fault."
+    },
+    {
+      "speaker": "Nala",
+      "text": "Whatever happened, you can't run from it forever. Your home is falling apart, and you're the only one who can help."
+    },
+    {
+      "speaker": "Simba",
+      "text": "You don't understand. If I go back, I'll face the past. I'm not ready for that."
+    },
+    {
+      "speaker": "Nala",
+      "text": "Then be ready for something else: for the animals starving without hope because you couldn't face your fear."
+    },
+    {
+      "speaker": "Simba",
+      "text": "That's not fair, Nala. You ask me to carry the whole kingdom after everything I've lost."
+    },
+    {
+      "speaker": "Nala",
+      "text": "I'm asking you to be who you were born to be, Simba. I'll be right there with you."
+    },
+    {
+      "speaker": "Simba",
+      "text": "I need time to think. Give me until sunrise. Then I'll tell you what I'll do."
+    }
+  ]
+}
