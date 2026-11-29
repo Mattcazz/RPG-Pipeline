@@ -39,10 +39,11 @@ Characters:
 
 Conflict:
 {conflict}
-{examples}"""
+{examples_section}"""
 
-EXAMPLES_INTRO = """
+EXAMPLES_SECTION = """
 Here are example dialogs written for similar situations. Use them only as a reference for style, pacing and format. Do NOT copy their lines or characters:
+{examples}
 """
 
 class Dialog(Stage):
@@ -59,5 +60,6 @@ class Dialog(Stage):
         self.retriever = retriever
 
     def build_prompt(self, **inputs):
-        examples = EXAMPLES_INTRO + self.retriever(**inputs)
-        return self.user_prompt.format(**inputs, examples=examples)
+        examples = self.retriever(**inputs)
+        section = EXAMPLES_SECTION.format(examples=examples) if examples else ""
+        return self.user_prompt.format(**inputs, examples_section=section)
